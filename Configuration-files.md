@@ -2,7 +2,7 @@ Creating a pipeline relies on multiple configurations files:
 
 ### Mandatory
 
-* [metadata](): sample metadata file with the sample name as first column
+* [metadata](https://github.com/FranckLejzerowicz/metagenomix/blob/main/metagenomix/doc/metadata.md): sample metadata file with the sample name as first column
 * [pipeline](): defined the sequence of softwares to run and in which order
 * [databases](): paths to the database names that may be used by the pipeline softwares
 
