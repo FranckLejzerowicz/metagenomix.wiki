@@ -1,12 +1,12 @@
 Creating a pipeline relies on multiple configurations files:
 
-# Mandatory
+### Mandatory
 
 * [metadata](): sample metadata file with the sample name as first column
 * [pipeline](): defined the sequence of softwares to run and in which order
 * [databases](): paths to the database names that may be used by the pipeline softwares
 
-# Optional
+### Optional
 
 * [parameters](): user-defined parameters for the software and their resource needs (for HPC jobs)
 * [modules](): names of the modules to load (`module load <name>`) for the pipeline softwares
