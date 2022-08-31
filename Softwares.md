@@ -1,0 +1,198 @@
+Softwares currently available to use in `metagenomics`. To use a software in your pipeline, write its name as indicated after each point below in the [pipeline `.yml` configuration file]().
+
+Note that some tools are *holistic*, meaning here that will run on each sample or on each group of co-assembled samples (please read about the [pre/post-pooling mechanism here]()). These softwares will be labelled with a cyclone emoji (:cyclone:). Those softwares that are not yet implemented are labelled with :construction:
+
+# Sequence filtering
+
+* [**filtering**](https://github.com/FranckLejzerowicz/metagenomix/blob/fe55f40528488696008cbf5c564184cbf679f2bf/metagenomix/tools/preprocess.py#L1001) performs the filtering of fastq files so that every sequences that aligns to any of the passed databases is discarded
+
+# Pre-processing
+
+* [**edit**](https://github.com/FranckLejzerowicz/metagenomix/blob/fe55f40528488696008cbf5c564184cbf679f2bf/metagenomix/tools/preprocess.py#L133) was developed for `metagenomix` specifically in order to add the read orientation to raw reads headers (it is always run first and can not be selected explicitely in the pipeline configuration file)
+* [**count**](https://github.com/FranckLejzerowicz/metagenomix/blob/fe55f40528488696008cbf5c564184cbf679f2bf/metagenomix/tools/preprocess.py#L201) was developed for `metagenomix` specifically to count the reads in sequence data files
+* [**fastqc**](https://github.com/s-andrews/FastQC) A quality control analysis tool for high throughput sequencing data
+* [**fastp**](https://github.com/OpenGene/fastp) provide fast all-in-one preprocessing for FastQ files. This tool is developed in C++ with multithreading supported to afford high performance ([paper](https://doi.org/10.1093/bioinformatics/bty560))
+* [**atropos**](https://github.com/jdidion/atropos) for specific, sensitive, and speedy trimming of NGS reads ([paper](http://journal.embnet.org/index.php/embnetjournal/article/view/200))
+* [**cutadapt**](https://github.com/marcelm/cutadapt) finds and removes adapter sequences, primers, poly-A tails and other types of unwanted sequence from your high-throughput sequencing reads ([paper](https://doi.org/10.7717/peerj.3720))
+* [**kneadata**](https://github.com/biobakery/kneaddata) performs quality control on metagenomic and metatranscriptomic sequencing data.
+* [**hifiadapterfilt**](https://github.com/sheinasim/HiFiAdapterFilt) Convert .bam to .fastq and remove reads with remnant PacBio adapter sequences ([paper](https://doi.org/10.1186/s12864-022-08375-1))
+* :construction: [**mapdamage2**](https://ginolhac.github.io/mapDamage/) tracks and quantify damage patterns in ancient DNA sequences ([paper](https://doi.org/10.1093/bioinformatics/btt193))
+
+# Alignment
+
+* [**bowtie2**](https://github.com/BenLangmead/bowtie2) Perform sequence alignment against custom, bowtie2-formatted databases ([paper](https://doi.org/10.1038/nmeth.1923))
+* :construction: [**salmon**](https://github.com/COMBINE-lab/salmon) Wicked-fast transcript quantification from RNA-seq data [paper](https://doi.org/10.1038/nmeth.4197)
+
+## Read mapping
+
+* :construction: [**mapping**]() 
+
+# Ecological distance measure
+
+* :cyclone: [**simka**](https://github.com/GATB/simka) is a *de novo* comparative metagenomics tool that represents each dataset as a k-mer spectrum and compute several classical ecological distances between them ([paper](https://doi.org/10.7717/peerj-cs.94))
+
+# Profiling
+
+* [**midas**](https://github.com/snayfach/MIDAS) is an integrated pipeline that leverages >30,000 reference genomes to estimate bacterial species abundance and strain-level genomic variation, including gene content and SNPs, from shotgun metagnomes ([paper](https://doi.org/10.1101/gr.201863.115))
+* [**kraken2**](https://github.com/DerrickWood/kraken2) is a taxonomic sequence classifier that assigns taxonomic labels to DNA sequences ([paper](https://doi.org/10.1186/s13059-019-1891-0))
+* [**bracken**](https://github.com/jenniferlu717/Bracken) is a highly accurate statistical method that computes the abundance of species in DNA sequences from a metagenomics sample ([paper](https://doi.org/10.7717/peerj-cs.104))
+* [**humann**](https://huttenhower.sph.harvard.edu/humann/) Abundance profiling of microbial taxa and metabolic pathways. ([paper](https://elifesciences.org/articles/65088))
+* [**metaphlan**](https://github.com/biobakery/MetaPhlAn/tree/3.0/) profiling the composition of microbial communities (Bacteria, Archaea and Eukaryotes) from metagenomic shotgun sequencing data (i.e. not 16S) with species-level ([paper](https://doi.org/10.7554/eLife.65088))
+* [**shogun**](https://github.com/knights-lab/SHOGUN) is a modular, accurate and scalable framework for microbiome quantification ([paper](https://doi.org/10.1093/bioinformatics/btaa277))
+* :cyclone: [**woltka**](https://github.com/qiyunzhu/woltka) is a versatile program for determining the structure and functional capacity of microbiomes ([paper](https://doi.org/10.1128/msystems.00167-22))
+* [**metaxa2**](https://microbiology.se/software/metaxa2/) improves the identification and taxonomic classification of small and large subunit rRNA in metagenomic data ([paper](https://doi.org/10.1111/1755-0998.12399))
+* :construction: [**phylophlan**](https://huttenhower.sph.harvard.edu/phylophlan/) ([paper](https://www.nature.com/articles/s41467-020-16366-7))
+* :construction: [**phyloflash**](http://hrgv.github.io/phyloFlash/) Reconstruct the SSU rRNAs and explore phylogenetic composition of an illumina (meta)genomic dataset. ([paper](https://journals.asm.org/doi/10.1128/mSystems.00920-20))
+* :construction: [**metamarker**]()
+* :construction: [**mocat2**](https://mocat.embl.de/) Taxonomic and functional abundance profiling, reads assembler and gene prediction. ([paper](https://academic.oup.com/bioinformatics/article/32/16/2520/1743334))
+
+# Paired-read merging
+
+* [**flash**](https://github.com/genome-vendor/FLASH) Merge paired-end reads from next-generation sequencing experiments ([paper](https://doi.org/10.1093/bioinformatics/btr507))
+* [**pear**](https://github.com/tseemann/PEAR) Assembles Illumina paired-end reads if the DNA fragment sizes are smaller than twice the length of reads ([paper](https://doi.org/10.1093/bioinformatics/btt593))
+* [**ngmerge**](https://github.com/harvardinformatics/NGmerge) Operates on paired-end high-throughput sequence reads in two distinct "stitch" and "adapter-removal" modes ([paper](https://doi.org/10.1186/s12859-018-2579-2))
+* [**bbmerge**](https://sourceforge.net/projects/bbmap) Merge two overlapping paired reads into a single read ([paper](https://doi.org/10.1371/journal.pone.0185056))
+
+# Co-assembly setup
+
+* [**pooling**](co-assembly configuration): please read about the [pre/post-pooling mechanism here]())
+
+# Assembling
+
+* [**spades**](https://github.com/ablab/spades) is an assembly toolkit containing various assembly pipelines ([paper](https://doi.org/10.1002/cpbi.102))
+  - [**spades_metaviral**](https://github.com/ablab/spades/tree/metaviral_publication) allows assembly of viruses from metagenomic data ([paper](https://doi.org/10.1093/bioinformatics/btaa490))
+  - [**spades_plasmid**](http://spades.bioinf.spbau.ru/plasmidSPAdes/) allows assembling plasmids from whole genome sequencing data ([paper](https://doi.org/10.1093/bioinformatics/btw493))
+  - [**spades_bio**](https://cab.spbu.ru/software/biosyntheticspades/) allows reconstructing biosynthetic gene clusters from assembly graph ([paper](http://www.genome.org/cgi/doi/10.1101/gr.243477.118.))
+* :cyclone: [**quast**](http://cab.spbu.ru/software/quast/) evaluates genome/metagenome assemblies by computing various metrics ([paper](https://doi.org/10.1093/bioinformatics/btt086))
+* [**plass**](https://github.com/soedinglab/plass) assembles short read sequencing data on a protein level ([paper](https://doi.org/10.1038/s41592-019-0437-4))
+* [**flye**](https://github.com/fenderglass/Flye) is a de novo assembler for single-molecule sequencing reads, such as those produced by PacBio and Oxford Nanopore Technologies ([paper](https://doi.org/10.1038/s41592-020-00971-x))
+* [**canu**](https://github.com/marbl/canu) is a fork of the Celera Assembler designed for high-noise single-molecule sequencing (such as the PacBio RSII or Oxford Nanopore MinION) ([paper](https://doi.org/10.1101/gr.215087.116))
+* [**necat**](https://github.com/xiaochuanle/necat) is an error correction and de-novo assembly tool for Nanopore long noisy reads ([paper](https://doi.org/10.1038/s41467-020-20236-7))
+* [**megahit**](https://github.com/voutcn/megahit) is an ultra-fast and memory-efficient NGS assembler ([paper](https://doi.org/10.1093/bioinformatics/btv033))
+* [**unicycler**](https://github.com/rrwick/Unicycler) is an assembly pipeline for bacterial genomes. It can assemble Illumina-only read sets where it functions as a SPAdes-optimiser ([paper](https://doi.org/10.1371/journal.pcbi.1005595))
+* :construction: [**mac**](https://github.com/bioinfomaticsCSU/MAC) Merging assemblies by using adjacency algebraic model and classification. [paper](https://doi.org/10.3389/fgene.2019.01396)
+
+# Binning
+
+* [**metawrap**](https://github.com/bxlab/metaWRAP) Flexible pipeline for genome-resolved metagenomic data analysis. ([paper](https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-018-0541-1))
+  - [**metawrap_binning**](https://github.com/bxlab/metaWRAP/blob/master/Module_descriptions.md) Initial bin extraction with MaxBin2, metaBAT2, and/or CONCOCT
+  - [**metawrap_refine**](https://github.com/bxlab/metaWRAP/blob/master/Module_descriptions.md) Consolidate of multiple binning predicitons into a superior bin set
+  - [**metawrap_reassemble**](https://github.com/bxlab/metaWRAP/blob/master/Module_descriptions.md) Reassemble bins to improve completion and N50, and reduce contamination
+  - [**metawrap_blobology**](https://github.com/bxlab/metaWRAP/blob/master/Module_descriptions.md) Visualize the community and extracted bins with blobplots
+  - [**metawrap_quantify**](https://github.com/bxlab/metaWRAP/blob/master/Module_descriptions.md) Estimate bin abundance across samples
+  - [**metawrap_classify**](https://github.com/bxlab/metaWRAP/blob/master/Module_descriptions.md) Conservative but accurate taxonomy prediction for bins
+  - [**metawrap_annotate**](https://github.com/bxlab/metaWRAP/blob/master/Module_descriptions.md) Functionally annotate genes in a set of bins
+* :construction: [**groopm**](https://github.com/Ecogenomics/GroopM) Metagenomic binning suite. ([paper](https://peerj.com/articles/603/))
+* :construction: [**yamb**](https://github.com/laxeye/YAMB) Yet Another Metagenome Binner - semi-automatic pipeline for metagenomic contigs binning. ([paper](https://www.biorxiv.org/content/10.1101/521286v1))
+* :construction: [**vamb**](https://github.com/RasmussenLab/) Variational autoencoder for metagenomic binning. ([paper](https://www.nature.com/articles/s41587-020-00777-4))
+
+# Annotation
+
+### Protein prediction
+
+* [**prodigal**](https://github.com/hyattpd/Prodigal) is a fast, reliable protein-coding gene prediction for prokaryotic genomes ([paper](https://doi.org/10.1186/1471-2105-11-119))
+
+### Protein annotation
+
+* [**rundbcan**](https://github.com/linnabrown/run_dbcan) Search for CAZymes ([paper](https://doi.org/10.1093/nar/gkx894))
+* The following two *search_* analyses were developed for `metagenomix` specifically:
+  * [**search_diamond**](https://github.com/FranckLejzerowicz/metagenomix/blob/fe55f40528488696008cbf5c564184cbf679f2bf/metagenomix/tools/annotation.py#L690) uses [diamond](https://github.com/bbuchfink/diamond) to align predicted protein data to custom, DIAMOND-formatted databases ([paper](https://doi.org/10.1038/s41592-021-01101-x)) ([more info](link))
+  * [**search_hmmer**](https://github.com/FranckLejzerowicz/metagenomix/blob/fe55f40528488696008cbf5c564184cbf679f2bf/metagenomix/tools/annotation.py#L736) uses [hmmsearch](http://hmmer.org/documentation.html) to detect proteins domain using custom, hmm profile databases ([paper](https://doi.org/10.1371/journal.pcbi.1002195)) ([more info](link))
+* :construction: [**metaclade2**](http://gitlab.lcqb.upmc.fr/vicedomini/metaclade2) Multi-source domain annotation. ([paper](https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-018-0532-2))
+* :construction: [**grasp2**](https://sourceforge.net/projects/grasp2/) is a gene-centric homolog search tool ([paper](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-019-2818-1))
+* :construction: [**signalp**](https://services.healthtech.dtu.dk/service.php?SignalP-6.0) predicts the presence of signal peptides and location of their cleavage sites in proteins ([paper](https://link.springer.com/article/10.1007/s10930-019-09838-3))
+* :construction: [**itasser**](https://zhanggroup.org/I-TASSER/) predicts protein structure annotates function based on protein structure ([paper](https://www.nature.com/articles/nmeth.3213))
+* :construction: :cyclone: [**metamarker**](https://bitbucket.org/mkoohim/metamarker) is a *de novo* pipeline to discover novel metagenomic biomarkers. ([paper](https://doi.org/10.1093/bioinformatics/btz123))
+
+## rRNA
+
+* [**barrnap**](https://github.com/tseemann/barrnap) predicts the location of ribosomal RNA genes in genomes (no paper)
+
+## Circularity
+
+* [**ccfind**](https://github.com/yosuken/ccfind) detect circular complete genomes with clues of terminal redundancy, originally designed for identification of complete virus genomes from metagenome assembly ([paper](https://doi.org/10.1128/mSphere.00359-16))
+
+## Eukaryotic sequences
+
+* [**tiara**](https://github.com/ibe-uw/tiara) is based on deep learning to identify eukaryotic sequences in the metagenomic data ([paper](https://doi.org/10.1093/bioinformatics/btab672))
+
+## Genomes
+
+* [**prokka**](https://github.com/tseemann/prokka) performs rapid prokaryotic genome annotation ([paper](https://doi.org/10.1093/bioinformatics/btu153))
+
+## Antibiotic-resistance genes
+
+* :cyclone: [**antismash**](https://github.com/antismash) allows the rapid genome-wide identification, annotation and analysis of secondary metabolite biosynthesis gene clusters in bacterial and fungal genomes ([paper](https://doi.org/10.1093/nar/gkab335))
+* [**deeparg**](https://bitbucket.org/gusphdproj/deeparg-ss/src/master/) predicts ARGs from metagenomes using deep learning ([paper](https://doi.org/10.1186/s40168-018-0401-z))
+  - [deeparg_predict](https://bitbucket.org/gusphdproj/deeparg-ss/src/master/) `deeparg predict` module only
+  - [deeparg_short](https://bitbucket.org/gusphdproj/deeparg-ss/src/master/) `deeparg short_reads_pipeline` module only
+* [**metamarc**](https://github.com/lakinsm/meta-marc) is a set of profile Hidden Markov Models developed for the purpose of screening and profiling resistance genes in DNA-based metagenomic data ([paper](https://doi.org/10.1038/s42003-019-0545-9))
+* [**karga**](https://github.com/DataIntellSystLab/KARGA) is a k-mer-based antibiotic gene resistance analyzer, a multi-platform Java toolkit for identifying ARGs from metagenomic short read data ([paper](https://ieeexplore.ieee.org/document/9508479))
+* [**kargva**](https://github.com/DataIntellSystLab/KARGVA) identifies antibiotic resistance from sequencing data conferred by point mutations in bacterial genes ([paper](https://ieeexplore.ieee.org/document/9508479))
+* [**abricate**](https://github.com/tseemann/abricate) allows for mass screening of contigs for antimicrobial resistance or virulence genes (no paper)
+* [**amrplusplus2**](https://github.com/meglab-metagenomics/amrplusplus_v2) is an easy to use app that identifies and characterizes resistance genes within sequence data ([paper](https://doi.org/10.1093/nar/gkw1009))
+
+## Integrons
+
+* [**integronfinder**](https://github.com/gem-pasteur/Integron_Finder) finds integrons in DNA sequences ([paper](https://doi.org/10.1093/nar/gkw319))
+
+## Macromolecular systems and pathways
+
+* [**macsyfinder**](https://github.com/gem-pasteur/macsyfinder) detects macromolecular systems in protein datasets using systems modelling and similarity search ([paper](https://doi.org/10.1371/journal.pone.0110726))
+* :construction: [**tmhmm**](https://services.healthtech.dtu.dk/service.php?TMHMM-2.0) Prediction of transmembrane helices in proteins. ([paper](https://www.sciencedirect.com/science/article/abs/pii/S0022283600943158?via%3Dihub))
+* :construction: [**ioncom**](https://zhanggroup.org/IonCom/) Ligand-specific method for small ligand (including metal and acid radical ions) binding site prediction. ([paper](https://academic.oup.com/bioinformatics/article/32/21/3260/2415108?login=true))
+
+#### Plasmids
+
+* [**plasmidfinder**](https://bitbucket.org/genomicepidemiology/plasmidfinder/src/master/) identifies and types plasmid replicons in whole-genome sequencing data [paper](https://doi.org/10.1007/978-1-4939-9877-7_20)
+* [**plasforest**](https://github.com/leaemiliepradier/PlasForest) is a random forest classifier of contigs to identify contigs of plasmid origin in contig and scaffold genomes [paper](https://doi.org/10.1186/s12859-021-04270-w)
+* :construction: [**deeplasmid**](https://github.com/wandreopoulos/deeplasmid) Separates plasmids from chromosomal sequences (ML). ([paper](https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkab1115/6454267))
+* :construction: [**mobsuite**](https://github.com/phac-nml/mob-suite) allows for clustering, reconstruction and typing of plasmids from draft assemblies ([paper](https://doi.org/10.1099/mgen.0.000206))
+
+#### Viruses
+
+* [**viralverify**](https://github.com/ablab/viralVerify) classifies contigs (output of metaviralSPAdes or other assemblers) as viral, non-viral or uncertain, based on gene content ([paper](https://doi.org/10.1093/bioinformatics/btaa490))
+* [**coconet**](https://github.com/Puumanamana/CoCoNet) is a binning method for viral metagenomes ([paper](https://doi.org/10.1093/bioinformatics/btab213))
+* [**threecac**](https://github.com/Shamir-Lab/3CAC) ("3CAC") is a three-class classifier designed to classify contigs in mixed metagenome assemblies as phages, plasmids, chromosomes, or uncertain ([paper](https://doi.org/10.1101/2021.11.05.467408))
+* :construction: [**deepvirfinder**](https://github.com/jessieren/DeepVirFinder) Identifying viruses from metagenomic data by (deep learning). ([paper](https://link.springer.com/article/10.1007/s40484-019-0187-4))
+* :construction: [**wish**](https://github.com/soedinglab/WIsH) predicts prokaryotic hosts from metagenomic phage contigs ([paper](https://academic.oup.com/bioinformatics/article/33/19/3113/3964377))
+* :construction: [**virstrain**](https://github.com/liaoherui/VirStrain) identifies RNA virus at the strain-level based on short reads ([paper](https://www.biorxiv.org/content/10.1101/2020.12.21.423722v2.abstract))
+
+# Genome operation
+
+* :cyclone: [**drep**](https://github.com/MrOlm/drep) dereplicates the binned genomes to obtain MAGs across samples ([paper](https://doi.org/10.1038/ismej.2017.126))
+
+# Genome quality check and annotation
+
+* [**checkm**](https://github.com/Ecogenomics/CheckM) provides a set of tools for assessing the quality of genomes recovered from isolates, single cells, or metagenomes ([paper](https://doi.org/10.1101/gr.186072.114))
+  - [**checkm_tetra**](https://github.com/Ecogenomics/CheckM/wiki/Utility-Commands#tetra) Calculate tetranucleotide signature of sequences
+  - [**checkm_tree**](https://github.com/Ecogenomics/CheckM/wiki/Genome-Quality-Commands#tree) Place bins in the reference genome tree
+  - [**checkm_treeqa**](https://github.com/Ecogenomics/CheckM/wiki/Genome-Quality-Commands#tree_qa) Assess phylogenetic markers found in each bin
+  - [**checkm_lineageset**](https://github.com/Ecogenomics/CheckM/wiki/Genome-Quality-Commands#lineage_set) Infer lineage-specific marker sets for each bin
+  - [**checkm_analyze**](https://github.com/Ecogenomics/CheckM/wiki/Genome-Quality-Commands#analyze) Identify marker genes in bins
+  - [**checkm_qa**](https://github.com/Ecogenomics/CheckM/wiki/Genome-Quality-Commands#qa) Assess bins for contamination and completeness
+  - [**checkm_coverage**](https://github.com/Ecogenomics/CheckM/wiki/Utility-Commands#coverage) Produces coverage profiles for all sequences within a set of genome bins
+  - [**checkm_unbinned**](https://github.com/Ecogenomics/CheckM/wiki/Utility-Commands#unbinned) Useful for determine which sequences for an assembly were not binned
+* [**checkm2**](https://github.com/chklovski/CheckM2) Assessing the quality of metagenome-derived genome bins using machine learning ([paper](https://doi.org/10.1101/2022.07.11.499243))
+* :construction: [**gtdbtk**](https://ecogenomics.github.io/GTDBTk/index.html) Taxonomic classification of bacterial and archaeal genomes based on [GTDB](https://gtdb.ecogenomic.org/). ([paper](https://academic.oup.com/bioinformatics/article/36/6/1925/5626182))
+
+# Strain-level analysis
+
+* [**lorikeet**]() Within-species variant analysis pipeline for metagenomic communities that utilizes both long and short reads (no paper)
+  - [**lorikeet_call**](https://rhysnewell.github.io/Lorikeet/usage/variant_calling) reassembly-based variant calling only
+  - [**lorikeet_consensus**](https://rhysnewell.github.io/Lorikeet/usage) genomes consensus only
+  - [**lorikeet_genotype**](https://rhysnewell.github.io/Lorikeet/usage/genotyping) genotyping and abundance only
+* :cyclone: [**strainphlan**](https://github.com/biobakery/MetaPhlAn/wiki/StrainPhlAn-3) tracks individual strains across a large set of samples ([paper](https://doi.org/10.7554/eLife.65088))
+* :construction: [**instrain**](https://github.com/MrOlm/inStrain) Stain-level analyses for co-occurring genome populations. ([paper](https://www.nature.com/articles/s41587-020-00797-0))
+* :construction: [**panphlan**](https://github.com/segatalab/panphlan) Strain-level profiler for gene composition of individual strains. ([paper](https://elifesciences.org/articles/65088))
+* :construction: [**strainsifter**](https://github.com/bhattlab/StrainSifter) Detection of a bacterial strain in one or more metagenome(s). ([paper](https://www.nature.com/articles/s41591-018-0202-8?sf200127381=1))
+* :construction: [**strainpro**](https://github.com/hsinnan75/StrainPro#download) Strain-level profiling. ([paper](https://www.biorxiv.org/content/10.1101/807149v1.article-metrics))
+
+# Pipeline suites
+
+* :construction: [**squeezemeta**](https://github.com/jtamames/SqueezeMeta) Complete pipeline for metagenomic analysis. ([paper](https://www.frontiersin.org/articles/10.3389/fmicb.2018.03349/full))
+* :construction: [**anvio**](https://anvio.org/) ([paper](https://www.nature.com/articles/s41564-020-00834-3) Integrated multi-omics at scale. [paper](https://peerj.com/articles/1319/?testing))
+
+# Visualization
+
+* :construction: [**graphlan**](https://github.com/biobakery/graphlan) High-quality circular representations of taxonomic and phylogenetic trees.
