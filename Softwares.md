@@ -165,33 +165,33 @@ Note that some tools are *holistic*, meaning here that will run on each sample o
 # Genome quality check and annotation
 
 * [**checkm**](https://github.com/Ecogenomics/CheckM) provides a set of tools for assessing the quality of genomes recovered from isolates, single cells, or metagenomes ([paper](https://doi.org/10.1101/gr.186072.114))
-  - [**checkm_tetra**](https://github.com/Ecogenomics/CheckM/wiki/Utility-Commands#tetra) Calculate tetranucleotide signature of sequences
-  - [**checkm_tree**](https://github.com/Ecogenomics/CheckM/wiki/Genome-Quality-Commands#tree) Place bins in the reference genome tree
-  - [**checkm_treeqa**](https://github.com/Ecogenomics/CheckM/wiki/Genome-Quality-Commands#tree_qa) Assess phylogenetic markers found in each bin
-  - [**checkm_lineageset**](https://github.com/Ecogenomics/CheckM/wiki/Genome-Quality-Commands#lineage_set) Infer lineage-specific marker sets for each bin
-  - [**checkm_analyze**](https://github.com/Ecogenomics/CheckM/wiki/Genome-Quality-Commands#analyze) Identify marker genes in bins
-  - [**checkm_qa**](https://github.com/Ecogenomics/CheckM/wiki/Genome-Quality-Commands#qa) Assess bins for contamination and completeness
-  - [**checkm_coverage**](https://github.com/Ecogenomics/CheckM/wiki/Utility-Commands#coverage) Produces coverage profiles for all sequences within a set of genome bins
-  - [**checkm_unbinned**](https://github.com/Ecogenomics/CheckM/wiki/Utility-Commands#unbinned) Useful for determine which sequences for an assembly were not binned
-* [**checkm2**](https://github.com/chklovski/CheckM2) Assessing the quality of metagenome-derived genome bins using machine learning ([paper](https://doi.org/10.1101/2022.07.11.499243))
-* :construction: [**gtdbtk**](https://ecogenomics.github.io/GTDBTk/index.html) Taxonomic classification of bacterial and archaeal genomes based on [GTDB](https://gtdb.ecogenomic.org/). ([paper](https://academic.oup.com/bioinformatics/article/36/6/1925/5626182))
+  - [**checkm_tetra**](https://github.com/Ecogenomics/CheckM/wiki/Utility-Commands#tetra) calculates tetranucleotide signature of sequences
+  - [**checkm_tree**](https://github.com/Ecogenomics/CheckM/wiki/Genome-Quality-Commands#tree) places bins in the reference genome tree
+  - [**checkm_treeqa**](https://github.com/Ecogenomics/CheckM/wiki/Genome-Quality-Commands#tree_qa) assesses phylogenetic markers found in each bin
+  - [**checkm_lineageset**](https://github.com/Ecogenomics/CheckM/wiki/Genome-Quality-Commands#lineage_set) infers lineage-specific marker sets for each bin
+  - [**checkm_analyze**](https://github.com/Ecogenomics/CheckM/wiki/Genome-Quality-Commands#analyze) identifies marker genes in bins
+  - [**checkm_qa**](https://github.com/Ecogenomics/CheckM/wiki/Genome-Quality-Commands#qa) assesses bins for contamination and completeness
+  - [**checkm_coverage**](https://github.com/Ecogenomics/CheckM/wiki/Utility-Commands#coverage) produces coverage profiles for all sequences within a set of genome bins
+  - [**checkm_unbinned**](https://github.com/Ecogenomics/CheckM/wiki/Utility-Commands#unbinned) is useful to determine which sequences for an assembly were not binned
+* [**checkm2**](https://github.com/chklovski/CheckM2) assesses the quality of metagenome-derived genome bins using machine learning ([paper](https://doi.org/10.1101/2022.07.11.499243))
+* :construction: [**gtdbtk**](https://ecogenomics.github.io/GTDBTk/index.html) allows for the taxonomic classification of bacterial and archaeal genomes based on [GTDB](https://gtdb.ecogenomic.org/). ([paper](https://academic.oup.com/bioinformatics/article/36/6/1925/5626182))
 
 # Strain-level analysis
 
-* [**lorikeet**]() Within-species variant analysis pipeline for metagenomic communities that utilizes both long and short reads (no paper)
-  - [**lorikeet_call**](https://rhysnewell.github.io/Lorikeet/usage/variant_calling) reassembly-based variant calling only
-  - [**lorikeet_consensus**](https://rhysnewell.github.io/Lorikeet/usage) genomes consensus only
-  - [**lorikeet_genotype**](https://rhysnewell.github.io/Lorikeet/usage/genotyping) genotyping and abundance only
+* [**lorikeet**]() is a within-species variant analysis pipeline for metagenomic communities that utilizes both long and short reads (no paper)
+  - [**lorikeet_call**](https://rhysnewell.github.io/Lorikeet/usage/variant_calling) for reassembly-based variant calling only
+  - [**lorikeet_consensus**](https://rhysnewell.github.io/Lorikeet/usage) for genomes consensus only
+  - [**lorikeet_genotype**](https://rhysnewell.github.io/Lorikeet/usage/genotyping) for genotyping and abundance only
 * :cyclone: [**strainphlan**](https://github.com/biobakery/MetaPhlAn/wiki/StrainPhlAn-3) tracks individual strains across a large set of samples ([paper](https://doi.org/10.7554/eLife.65088))
-* :construction: [**instrain**](https://github.com/MrOlm/inStrain) Stain-level analyses for co-occurring genome populations. ([paper](https://www.nature.com/articles/s41587-020-00797-0))
-* :construction: [**panphlan**](https://github.com/segatalab/panphlan) Strain-level profiler for gene composition of individual strains. ([paper](https://elifesciences.org/articles/65088))
-* :construction: [**strainsifter**](https://github.com/bhattlab/StrainSifter) Detection of a bacterial strain in one or more metagenome(s). ([paper](https://www.nature.com/articles/s41591-018-0202-8?sf200127381=1))
-* :construction: [**strainpro**](https://github.com/hsinnan75/StrainPro#download) Strain-level profiling. ([paper](https://www.biorxiv.org/content/10.1101/807149v1.article-metrics))
+* :construction: [**instrain**](https://github.com/MrOlm/inStrain) allows for stain-level analyses for co-occurring genome populations ([paper](https://www.nature.com/articles/s41587-020-00797-0))
+* :construction: [**panphlan**](https://github.com/segatalab/panphlan) is a strain-level profiler for gene composition of individual strains ([paper](https://elifesciences.org/articles/65088))
+* :construction: [**strainsifter**](https://github.com/bhattlab/StrainSifter) detects a bacterial strain in one or more metagenome(s) ([paper](https://www.nature.com/articles/s41591-018-0202-8?sf200127381=1))
+* :construction: [**strainpro**](https://github.com/hsinnan75/StrainPro#download) allows for strain-level profiling ([paper](https://www.biorxiv.org/content/10.1101/807149v1.article-metrics))
 
 # Pipeline suites
 
-* :construction: [**squeezemeta**](https://github.com/jtamames/SqueezeMeta) Complete pipeline for metagenomic analysis. ([paper](https://www.frontiersin.org/articles/10.3389/fmicb.2018.03349/full))
-* :construction: [**anvio**](https://anvio.org/) ([paper](https://www.nature.com/articles/s41564-020-00834-3) Integrated multi-omics at scale. [paper](https://peerj.com/articles/1319/?testing))
+* :construction: [**squeezemeta**](https://github.com/jtamames/SqueezeMeta) is a complete metagenomic analysis pipeline ([paper](https://www.frontiersin.org/articles/10.3389/fmicb.2018.03349/full))
+* :construction: [**anvio**](https://anvio.org/) integrates multi-omics at scale [paper](https://peerj.com/articles/1319/?testing), [paper](https://www.nature.com/articles/s41564-020-00834-3))
 
 # Visualization
 
