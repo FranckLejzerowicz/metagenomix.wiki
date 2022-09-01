@@ -69,7 +69,7 @@ Note that some tools are *holistic*, meaning here that will run on each sample o
 * [**canu**](https://github.com/marbl/canu) is a fork of the Celera Assembler designed for high-noise single-molecule sequencing (such as the PacBio RSII or Oxford Nanopore MinION) ([paper](https://doi.org/10.1101/gr.215087.116))
 * [**necat**](https://github.com/xiaochuanle/necat) is an error correction and de-novo assembly tool for Nanopore long noisy reads ([paper](https://doi.org/10.1038/s41467-020-20236-7))
 * [**megahit**](https://github.com/voutcn/megahit) is an ultra-fast and memory-efficient NGS assembler ([paper](https://doi.org/10.1093/bioinformatics/btv033))
-* [**unicycler**](https://github.com/rrwick/Unicycler) is an assembly pipeline for bacterial genomes. It can assemble Illumina-only read sets where it functions as a SPAdes-optimiser ([paper](https://doi.org/10.1371/journal.pcbi.1005595))
+* [**unicycler**](https://github.com/rrwick/Unicycler) is a hybrid assembly pipeline for bacterial genomes ([paper](https://doi.org/10.1371/journal.pcbi.1005595))
 * :construction: [**mac**](https://github.com/bioinfomaticsCSU/MAC) Merging assemblies by using adjacency algebraic model and classification. [paper](https://doi.org/10.3389/fgene.2019.01396)
 
 # Binning
