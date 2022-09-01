@@ -16,7 +16,25 @@ Given the fact that the input is always a dictionary but that its content can be
 
 The `metagenomix` project includes a folder named "softwares", where different python (`.py`) [code files](https://github.com/FranckLejzerowicz/metagenomix/blob/main/metagenomix/doc/software_files.md) where created to contain the code for different groups of softwares. these groups were defined based on the type of analyses that these softwares are supposed to do. You may not agree on this rather loosely defined categorisation (it does not match the categories of the current [softwares list](https://github.com/FranckLejzerowicz/metagenomix/wiki/Softwares)): it will be possible to redistribute the code later on.
 
+# Tutorial
 
+
+# Templates
+
+## Code
+
+### Main (`<software>()`)
+
+### Getters (`get_<software>()`)
+
+### Command (`<software>_cmd()`)
+
+## Parameters
+
+## Unittests
+
+
+# Notes
 
 ## Do's
 
