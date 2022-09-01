@@ -23,7 +23,7 @@ Note that some tools are *holistic*, meaning here that will run on each sample o
 * [**bowtie2**](https://github.com/BenLangmead/bowtie2) Perform sequence alignment against custom, bowtie2-formatted databases ([paper](https://doi.org/10.1038/nmeth.1923))
 * :construction: [**salmon**](https://github.com/COMBINE-lab/salmon) Wicked-fast transcript quantification from RNA-seq data [paper](https://doi.org/10.1038/nmeth.4197)
 
-## Read mapping
+# Read mapping
 
 * :construction: [**mapping**]() 
 
@@ -104,23 +104,23 @@ Note that some tools are *holistic*, meaning here that will run on each sample o
 * :construction: [**itasser**](https://zhanggroup.org/I-TASSER/) predicts protein structure annotates function based on protein structure ([paper](https://www.nature.com/articles/nmeth.3213))
 * :construction: :cyclone: [**metamarker**](https://bitbucket.org/mkoohim/metamarker) is a *de novo* pipeline to discover novel metagenomic biomarkers. ([paper](https://doi.org/10.1093/bioinformatics/btz123))
 
-## rRNA
+### rRNA
 
 * [**barrnap**](https://github.com/tseemann/barrnap) predicts the location of ribosomal RNA genes in genomes (no paper)
 
-## Circularity
+### Circularity
 
 * [**ccfind**](https://github.com/yosuken/ccfind) detect circular complete genomes with clues of terminal redundancy, originally designed for identification of complete virus genomes from metagenome assembly ([paper](https://doi.org/10.1128/mSphere.00359-16))
 
-## Eukaryotic sequences
+### Eukaryotic sequences
 
 * [**tiara**](https://github.com/ibe-uw/tiara) is based on deep learning to identify eukaryotic sequences in the metagenomic data ([paper](https://doi.org/10.1093/bioinformatics/btab672))
 
-## Genomes
+### Genomes
 
 * [**prokka**](https://github.com/tseemann/prokka) performs rapid prokaryotic genome annotation ([paper](https://doi.org/10.1093/bioinformatics/btu153))
 
-## Antibiotic-resistance genes
+### Antibiotic-resistance genes
 
 * :cyclone: [**antismash**](https://github.com/antismash) allows the rapid genome-wide identification, annotation and analysis of secondary metabolite biosynthesis gene clusters in bacterial and fungal genomes ([paper](https://doi.org/10.1093/nar/gkab335))
 * [**deeparg**](https://bitbucket.org/gusphdproj/deeparg-ss/src/master/) predicts ARGs from metagenomes using deep learning ([paper](https://doi.org/10.1186/s40168-018-0401-z))
@@ -132,24 +132,24 @@ Note that some tools are *holistic*, meaning here that will run on each sample o
 * [**abricate**](https://github.com/tseemann/abricate) allows for mass screening of contigs for antimicrobial resistance or virulence genes (no paper)
 * [**amrplusplus2**](https://github.com/meglab-metagenomics/amrplusplus_v2) is an easy to use app that identifies and characterizes resistance genes within sequence data ([paper](https://doi.org/10.1093/nar/gkw1009))
 
-## Integrons
+### Integrons
 
 * [**integronfinder**](https://github.com/gem-pasteur/Integron_Finder) finds integrons in DNA sequences ([paper](https://doi.org/10.1093/nar/gkw319))
 
-## Macromolecular systems and pathways
+### Macromolecular systems and pathways
 
 * [**macsyfinder**](https://github.com/gem-pasteur/macsyfinder) detects macromolecular systems in protein datasets using systems modelling and similarity search ([paper](https://doi.org/10.1371/journal.pone.0110726))
 * :construction: [**tmhmm**](https://services.healthtech.dtu.dk/service.php?TMHMM-2.0) Prediction of transmembrane helices in proteins. ([paper](https://www.sciencedirect.com/science/article/abs/pii/S0022283600943158?via%3Dihub))
 * :construction: [**ioncom**](https://zhanggroup.org/IonCom/) Ligand-specific method for small ligand (including metal and acid radical ions) binding site prediction. ([paper](https://academic.oup.com/bioinformatics/article/32/21/3260/2415108?login=true))
 
-#### Plasmids
+### Plasmids
 
 * [**plasmidfinder**](https://bitbucket.org/genomicepidemiology/plasmidfinder/src/master/) identifies and types plasmid replicons in whole-genome sequencing data [paper](https://doi.org/10.1007/978-1-4939-9877-7_20)
 * [**plasforest**](https://github.com/leaemiliepradier/PlasForest) is a random forest classifier of contigs to identify contigs of plasmid origin in contig and scaffold genomes [paper](https://doi.org/10.1186/s12859-021-04270-w)
 * :construction: [**deeplasmid**](https://github.com/wandreopoulos/deeplasmid) Separates plasmids from chromosomal sequences (ML). ([paper](https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkab1115/6454267))
 * :construction: [**mobsuite**](https://github.com/phac-nml/mob-suite) allows for clustering, reconstruction and typing of plasmids from draft assemblies ([paper](https://doi.org/10.1099/mgen.0.000206))
 
-#### Viruses
+### Viruses
 
 * [**viralverify**](https://github.com/ablab/viralVerify) classifies contigs (output of metaviralSPAdes or other assemblers) as viral, non-viral or uncertain, based on gene content ([paper](https://doi.org/10.1093/bioinformatics/btaa490))
 * [**coconet**](https://github.com/Puumanamana/CoCoNet) is a binning method for viral metagenomes ([paper](https://doi.org/10.1093/bioinformatics/btab213))
