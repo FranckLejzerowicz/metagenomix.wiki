@@ -1,6 +1,6 @@
 Softwares currently available to use in `metagenomix`. To use a software in your pipeline, write its name as indicated after each point below in the [pipeline configuration](https://github.com/FranckLejzerowicz/metagenomix/blob/main/metagenomix/doc/pipeline.md) file.
 
-Note that some tools are *holistic*, meaning that will run on all samples or all groups of co-assembled samples (please read about the [co-assembly mechanism](https://github.com/FranckLejzerowicz/metagenomix/blob/main/metagenomix/doc/pooling.md)). Such holistic softwares are labelled with a cyclone emoji :cyclone:, and softwares that are not yet implemented are labelled with the construction emoji :construction:.
+Note that some tools are *holistic*, meaning that will run on all samples or all groups of samples that are pooled for co-assembly (please read about the [co-assembly pooling mechanism](https://github.com/FranckLejzerowicz/metagenomix/blob/main/metagenomix/doc/pooling.md)). Such holistic softwares are labelled with a cyclone emoji :cyclone:, and softwares that are not yet implemented are labelled with the construction emoji :construction:.
 
 # Sequence filtering
 
