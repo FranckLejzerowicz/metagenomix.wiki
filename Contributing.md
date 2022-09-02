@@ -54,5 +54,5 @@ There can be exceptions to this for complex softwares that _themselves_ are pipe
 
 ## Final note
 
-It is always nice to learn from each other at a patient, accepting and constructive pace. Hence, please do not hesitate to be creative and ask questions that I hope we will discuss with clearity, open-mindedness and friendly manners. Thanks for you interest!
+It is always nice to learn from each other at a patient, accepting and constructive pace. Hence, please do not hesitate to be creative and ask questions that I hope we will discuss with clarity, open-mindedness and friendly manners. Thanks for you interest!
 
