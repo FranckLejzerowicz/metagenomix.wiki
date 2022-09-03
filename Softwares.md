@@ -18,18 +18,21 @@ Note that some tools are *holistic*, meaning that will run on all samples or all
 * [**hifiadapterfilt**](https://github.com/sheinasim/HiFiAdapterFilt) Convert .bam to .fastq and remove reads with remnant PacBio adapter sequences ([paper](https://doi.org/10.1186/s12864-022-08375-1))
 * :construction: [**mapdamage2**](https://ginolhac.github.io/mapDamage/) tracks and quantify damage patterns in ancient DNA sequences ([paper](https://doi.org/10.1093/bioinformatics/btt193))
 
+# Ecological distance measure
+
+* :cyclone: [**simka**](https://github.com/GATB/simka) is a *de novo* comparative metagenomics tool that represents each dataset as a k-mer spectrum and compute several classical ecological distances between them ([paper](https://doi.org/10.7717/peerj-cs.94))
+
+# Paired-read merging
+
+* [**flash**](https://github.com/genome-vendor/FLASH) Merge paired-end reads from next-generation sequencing experiments ([paper](https://doi.org/10.1093/bioinformatics/btr507))
+* [**pear**](https://github.com/tseemann/PEAR) Assembles Illumina paired-end reads if the DNA fragment sizes are smaller than twice the length of reads ([paper](https://doi.org/10.1093/bioinformatics/btt593))
+* [**ngmerge**](https://github.com/harvardinformatics/NGmerge) Operates on paired-end high-throughput sequence reads in two distinct "stitch" and "adapter-removal" modes ([paper](https://doi.org/10.1186/s12859-018-2579-2))
+* [**bbmerge**](https://sourceforge.net/projects/bbmap) Merge two overlapping paired reads into a single read ([paper](https://doi.org/10.1371/journal.pone.0185056))
+
 # Alignment
 
 * [**bowtie2**](https://github.com/BenLangmead/bowtie2) Perform sequence alignment against custom, bowtie2-formatted databases ([paper](https://doi.org/10.1038/nmeth.1923))
 * :construction: [**salmon**](https://github.com/COMBINE-lab/salmon) Wicked-fast transcript quantification from RNA-seq data [paper](https://doi.org/10.1038/nmeth.4197)
-
-# Read mapping
-
-* :construction: [**mapping**]() 
-
-# Ecological distance measure
-
-* :cyclone: [**simka**](https://github.com/GATB/simka) is a *de novo* comparative metagenomics tool that represents each dataset as a k-mer spectrum and compute several classical ecological distances between them ([paper](https://doi.org/10.7717/peerj-cs.94))
 
 # Profiling
 
@@ -46,16 +49,13 @@ Note that some tools are *holistic*, meaning that will run on all samples or all
 * :construction: [**metamarker**]()
 * :construction: [**mocat2**](https://mocat.embl.de/) Taxonomic and functional abundance profiling, reads assembler and gene prediction. ([paper](https://academic.oup.com/bioinformatics/article/32/16/2520/1743334))
 
-# Paired-read merging
+# Read mapping
 
-* [**flash**](https://github.com/genome-vendor/FLASH) Merge paired-end reads from next-generation sequencing experiments ([paper](https://doi.org/10.1093/bioinformatics/btr507))
-* [**pear**](https://github.com/tseemann/PEAR) Assembles Illumina paired-end reads if the DNA fragment sizes are smaller than twice the length of reads ([paper](https://doi.org/10.1093/bioinformatics/btt593))
-* [**ngmerge**](https://github.com/harvardinformatics/NGmerge) Operates on paired-end high-throughput sequence reads in two distinct "stitch" and "adapter-removal" modes ([paper](https://doi.org/10.1186/s12859-018-2579-2))
-* [**bbmerge**](https://sourceforge.net/projects/bbmap) Merge two overlapping paired reads into a single read ([paper](https://doi.org/10.1371/journal.pone.0185056))
+* :construction: [**mapping**]() 
 
-# Co-assembly setup
+# Pooling
 
-* [**pooling**](co-assembly configuration): please read about the [pre/post-pooling mechanism here]())
+* [**pooling**](https://github.com/FranckLejzerowicz/metagenomix/blob/main/metagenomix/doc/pooling.md): please read about the [pooling mechanism](https://github.com/FranckLejzerowicz/metagenomix/blob/main/metagenomix/doc/tutorials/code/core/commands.md#pooling))
 
 # Assembling
 
