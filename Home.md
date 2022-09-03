@@ -1,6 +1,12 @@
+# Overview
+
 `metagenomix` allows **creating** command-lines to run shotgun metagenomics analysis softwares one after another according to pipelines and parameters (for the softwares and for HPC computing resources) that can be fully configured by the user, including sample groups for co-assembly as well as species to target for strain-level analyses. Beside the main purpose of creating pipelines, `metagenomix` allows monitoring, managing and exporting the outputs of these pipelines.
 
+
+# Contents
+
 Please explore the documentation before using:
+
 * [Running](https://github.com/FranckLejzerowicz/metagenomix/wiki/Running)
   * [Creating](https://github.com/FranckLejzerowicz/metagenomix/blob/main/metagenomix/doc/creating.md#creating)
     * [Input](https://github.com/FranckLejzerowicz/metagenomix/blob/main/metagenomix/doc/creating.md#input)
