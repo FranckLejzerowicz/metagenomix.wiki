@@ -193,6 +193,6 @@ Note that some tools are *holistic*, meaning that will run on all samples or all
 * :construction: [**squeezemeta**](https://github.com/jtamames/SqueezeMeta) is a complete metagenomic analysis pipeline ([paper](https://www.frontiersin.org/articles/10.3389/fmicb.2018.03349/full))
 * :construction: [**anvio**](https://anvio.org/) integrates multi-omics at scale [paper](https://peerj.com/articles/1319/?testing), [paper](https://www.nature.com/articles/s41564-020-00834-3))
 
-# Visualization
+# Visualisation
 
 * :construction: [**graphlan**](https://github.com/biobakery/graphlan) High-quality circular representations of taxonomic and phylogenetic trees.
