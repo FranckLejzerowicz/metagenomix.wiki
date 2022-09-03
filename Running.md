@@ -12,7 +12,7 @@ In `metagenomix`, five main commands are available:
 
 This is the main command to write the scripts of a shotgun metagenomics pipeline, as this is how all the inputs and [configuration files](https://github.com/FranckLejzerowicz/metagenomix/wiki/Configuration-files) are provided by the user, along with other command-line arguments controlling the behaviour of the jobs and whether extra information should be printed to the screen.
 
-Read more about [creating](https://github.com/FranckLejzerowicz/metagenomix/blob/main/metagenomix/doc/creating.md#creating) all the jobs of a pipeline.
+#### Read more about [creating](https://github.com/FranckLejzerowicz/metagenomix/blob/main/metagenomix/doc/creating.md#creating) all the jobs of a pipeline.
 
 # Monitor
 
