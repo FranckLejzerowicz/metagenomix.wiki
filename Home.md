@@ -7,7 +7,7 @@
 
 Please explore the documentation before using:
 
-* [Running](https://github.com/FranckLejzerowicz/metagenomix/wiki/Running)
+* [Usage](https://github.com/FranckLejzerowicz/metagenomix/wiki/Running)
   * [Creating](https://github.com/FranckLejzerowicz/metagenomix/blob/main/metagenomix/doc/creating.md#creating)
     * [Input](https://github.com/FranckLejzerowicz/metagenomix/blob/main/metagenomix/doc/creating.md#input)
       * [Fastq file folders](https://github.com/FranckLejzerowicz/metagenomix/blob/main/metagenomix/doc/creating.md#fastq-file-folders)
@@ -53,12 +53,7 @@ Please explore the documentation before using:
   * [Pipeline suites](https://github.com/FranckLejzerowicz/metagenomix/wiki/Softwares#pipeline-suites)
   * [Visualisation](https://github.com/FranckLejzerowicz/metagenomix/wiki/Softwares#visualisation)
 * [Contributing](https://github.com/FranckLejzerowicz/metagenomix/wiki/Contributing)
-* [Overview](https://github.com/FranckLejzerowicz/metagenomix/wiki/Contributing#overview)
-* [Tutorial](https://github.com/FranckLejzerowicz/metagenomix/wiki/Contributing#tutorial)
-  * [Basic architecture](https://github.com/FranckLejzerowicz/metagenomix/wiki/Contributing#basic-architecture)
-  * [Code files](https://github.com/FranckLejzerowicz/metagenomix/wiki/Contributing#code-files)
-* [Templates](https://github.com/FranckLejzerowicz/metagenomix/wiki/Contributing#templates)
-  * [Code](https://github.com/FranckLejzerowicz/metagenomix/wiki/Contributing#code)
-  * [Parameters](https://github.com/FranckLejzerowicz/metagenomix/wiki/Contributing#parameters)
-  * [Unittests](https://github.com/FranckLejzerowicz/metagenomix/wiki/Contributing#unittests)
-* [Notes](https://github.com/FranckLejzerowicz/metagenomix/wiki/Contributing#notes)
+  * [Overview](https://github.com/FranckLejzerowicz/metagenomix/wiki/Contributing#overview)
+  * [Tutorial](https://github.com/FranckLejzerowicz/metagenomix/wiki/Contributing#tutorial)
+  * [Templates](https://github.com/FranckLejzerowicz/metagenomix/wiki/Contributing#templates)
+  * [Notes](https://github.com/FranckLejzerowicz/metagenomix/wiki/Contributing#notes)
