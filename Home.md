@@ -17,7 +17,7 @@ Please explore the documentation before using:
       * [Jobs](https://github.com/FranckLejzerowicz/metagenomix/blob/main/metagenomix/doc/creating.md#jobs)
       * [Terminal output](https://github.com/FranckLejzerowicz/metagenomix/blob/main/metagenomix/doc/creating.md#terminal-output)
       * [Runs output](https://github.com/FranckLejzerowicz/metagenomix/blob/main/metagenomix/doc/creating.md#runs-output)
-      * [Running](https://github.com/FranckLejzerowicz/metagenomix/blob/main/metagenomix/doc/creating.md#running)
+      * [Running jobs](https://github.com/FranckLejzerowicz/metagenomix/blob/main/metagenomix/doc/creating.md#running)
     * [Computing and monitoring](https://github.com/FranckLejzerowicz/metagenomix/blob/main/metagenomix/doc/creating.md#computing-and-monitoring)
       * [Computing](https://github.com/FranckLejzerowicz/metagenomix/blob/main/metagenomix/doc/creating.md#computing)
       * [Monitoring and behaviour](https://github.com/FranckLejzerowicz/metagenomix/blob/main/metagenomix/doc/creating.md#monitoring-and-behaviour)
