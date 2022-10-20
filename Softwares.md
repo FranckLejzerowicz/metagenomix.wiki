@@ -129,6 +129,7 @@ Note that some tools are *holistic*, meaning that will run on all samples or all
 * [**metamarc**](https://github.com/lakinsm/meta-marc) is a set of profile Hidden Markov Models developed for the purpose of screening and profiling resistance genes in DNA-based metagenomic data ([paper](https://doi.org/10.1038/s42003-019-0545-9))
 * [**karga**](https://github.com/DataIntellSystLab/KARGA) is a k-mer-based antibiotic gene resistance analyzer, a multi-platform Java toolkit for identifying ARGs from metagenomic short read data ([paper](https://ieeexplore.ieee.org/document/9508479))
 * [**kargva**](https://github.com/DataIntellSystLab/KARGVA) identifies antibiotic resistance from sequencing data conferred by point mutations in bacterial genes ([paper](https://ieeexplore.ieee.org/document/9508479))
+* [**amrfinderplus**](https://github.com/ncbi/amr/wiki) Identify acquired ARGs in bacterial protein and/or assembled nucleotide sequences as well as known resistance-associated point mutations for several taxa. ([paper](https://doi.org/10.1038%2Fs41598-021-91456-0))
 * [**abricate**](https://github.com/tseemann/abricate) allows for mass screening of contigs for antimicrobial resistance or virulence genes (no paper)
 * [**amrplusplus2**](https://github.com/meglab-metagenomics/amrplusplus_v2) is an easy to use app that identifies and characterizes resistance genes within sequence data ([paper](https://doi.org/10.1093/nar/gkw1009))
 
