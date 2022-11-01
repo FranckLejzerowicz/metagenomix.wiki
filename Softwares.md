@@ -133,6 +133,7 @@ Note that some tools are *holistic*, meaning that will run on all samples or all
 * [**abricate**](https://github.com/tseemann/abricate) allows for mass screening of contigs for antimicrobial resistance or virulence genes (no paper)
 * [**metacompare**](https://github.com/minoh0201/MetaCompare) estimate potential for ARGs to be disseminated into human pathogens from a given environmental sample using resistome risk prioritization ([paper](https://doi.org/10.1093/femsec/fiy079))
 * [**amrplusplus2**](https://github.com/meglab-metagenomics/amrplusplus_v2) is an easy to use app that identifies and characterizes resistance genes within sequence data ([paper](https://doi.org/10.1093/nar/gkw1009))
+* :construction: [**amrfinderplus**](https://github.com/ncbi/amr) find acquired antimicrobial resistance genes and some point mutations in protein or assembled nucleotide sequences ([paper](https://doi.org/10.1038/s41598-021-91456-0))
 
 
 ### Integrons
