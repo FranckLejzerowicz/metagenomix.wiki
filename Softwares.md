@@ -131,7 +131,9 @@ Note that some tools are *holistic*, meaning that will run on all samples or all
 * [**kargva**](https://github.com/DataIntellSystLab/KARGVA) identifies antibiotic resistance from sequencing data conferred by point mutations in bacterial genes ([paper](https://ieeexplore.ieee.org/document/9508479))
 * [**amrfinderplus**](https://github.com/ncbi/amr/wiki) Identify acquired ARGs in bacterial protein and/or assembled nucleotide sequences as well as known resistance-associated point mutations for several taxa. ([paper](https://doi.org/10.1038%2Fs41598-021-91456-0))
 * [**abricate**](https://github.com/tseemann/abricate) allows for mass screening of contigs for antimicrobial resistance or virulence genes (no paper)
+* [**metacompare**](https://github.com/minoh0201/MetaCompare) estimate potential for ARGs to be disseminated into human pathogens from a given environmental sample using resistome risk prioritization ([paper](https://doi.org/10.1093/femsec/fiy079))
 * [**amrplusplus2**](https://github.com/meglab-metagenomics/amrplusplus_v2) is an easy to use app that identifies and characterizes resistance genes within sequence data ([paper](https://doi.org/10.1093/nar/gkw1009))
+
 
 ### Integrons
 
