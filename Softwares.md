@@ -33,6 +33,8 @@ Note that some tools are *holistic*, meaning that will run on all samples or all
 
 * [**bowtie2**](https://github.com/BenLangmead/bowtie2) Perform sequence alignment against custom, bowtie2-formatted databases ([paper](https://doi.org/10.1038/nmeth.1923))
 * :construction: [**salmon**](https://github.com/COMBINE-lab/salmon) Wicked-fast transcript quantification from RNA-seq data [paper](https://doi.org/10.1038/nmeth.4197)
+* :construction: [**kallisto**](https://github.com/pachterlab/kallisto) quantifying abundances of transcripts from RNA-Seq data and other sequencing reads using pseudoalignment ([paper](https://doi.org/10.1038/nbt.3519))
+* :construction: [**mapping**] was developed for `metagenomix` specifically to align reads using different aligners, such as [BWA](https://bio-bwa.sourceforge.net), [bowtie2](https://bowtie-bio.sourceforge.net/bowtie2/index.shtml), [minimap2](https://github.com/lh3/minimap2)
 
 # Profiling
 
@@ -48,6 +50,9 @@ Note that some tools are *holistic*, meaning that will run on all samples or all
 * :construction: [**phyloflash**](http://hrgv.github.io/phyloFlash/) Reconstruct the SSU rRNAs and explore phylogenetic composition of an illumina (meta)genomic dataset. ([paper](https://journals.asm.org/doi/10.1128/mSystems.00920-20))
 * :construction: [**metamarker**]()
 * :construction: [**mocat2**](https://mocat.embl.de/) Taxonomic and functional abundance profiling, reads assembler and gene prediction. ([paper](https://academic.oup.com/bioinformatics/article/32/16/2520/1743334))
+* :construction: [**motus**](https://github.com/motu-tool/mOTUs) estimates relative taxonomic abundance of known and currently unknown microbial community members using metagenomic shotgun sequencing data ([paper](https://doi.org/10.1038/s41467-019-08844-4))
+* :construction: [**ngless**](https://github.com/ngless-toolkit/ngless) is a domain-specific language for next-generation sequencing data processing ([paper](https://doi.org/10.1186/s40168-019-0684-8))
+* :construction: [**eggnogmapper**](https://github.com/eggnogdb/eggnog-mapper) uses precomputed orthologous groups and phylogenies from the eggNOG database (http://eggnog5.embl.de) to transfer functional information from fine-grained orthologs only ([paper](https://doi.org/10.1093/molbev/msab293))
 
 # Read mapping
 
@@ -85,6 +90,8 @@ Note that some tools are *holistic*, meaning that will run on all samples or all
 * :construction: [**groopm**](https://github.com/Ecogenomics/GroopM) Metagenomic binning suite. ([paper](https://peerj.com/articles/603/))
 * :construction: [**yamb**](https://github.com/laxeye/YAMB) Yet Another Metagenome Binner - semi-automatic pipeline for metagenomic contigs binning. ([paper](https://www.biorxiv.org/content/10.1101/521286v1))
 * :construction: [**vamb**](https://github.com/RasmussenLab/) Variational autoencoder for metagenomic binning. ([paper](https://www.nature.com/articles/s41587-020-00777-4))
+* :construction: [**binspreader**](https://github.com/ablab/spades/releases/tag/binspreader-recombseq) refine metagenome-assembled genomes (MAGs) obtained from existing tools ([paper](https://doi.org/10.1016/j.isci.2022.104770))
+* :construction: [**mycc**](https://sourceforge.net/projects/sb2nhri/files/MyCC/) combines genomic signatures, marker genes and optional contig coverages within one or multiple samples ([paper](https://doi.org/10.1038/srep24175))
 
 # Annotation
 
@@ -134,11 +141,11 @@ Note that some tools are *holistic*, meaning that will run on all samples or all
 * [**metacompare**](https://github.com/minoh0201/MetaCompare) estimate potential for ARGs to be disseminated into human pathogens from a given environmental sample using resistome risk prioritization ([paper](https://doi.org/10.1093/femsec/fiy079))
 * [**amrplusplus2**](https://github.com/meglab-metagenomics/amrplusplus_v2) is an easy to use app that identifies and characterizes resistance genes within sequence data ([paper](https://doi.org/10.1093/nar/gkw1009))
 * :construction: [**amrfinderplus**](https://github.com/ncbi/amr) find acquired antimicrobial resistance genes and some point mutations in protein or assembled nucleotide sequences ([paper](https://doi.org/10.1038/s41598-021-91456-0))
-
+* :construction: [**argsoap**](https://github.com/biofuture/Ublastx_stageone) annotates and classify antibiotic resistance gene-like sequences from metagenomic data ([paper](https://doi.org/10.1093/bioinformatics/bty053))
 
 ### Integrons
 
-* [**integronfinder**](https://github.com/gem-pasteur/Integron_Finder) finds integrons in DNA sequences ([paper](https://doi.org/10.1093/nar/gkw319))
+* :construction: [**integronfinder**](https://github.com/gem-pasteur/Integron_Finder) finds integrons in DNA sequences ([paper](https://doi.org/10.1093/nar/gkw319))
 
 ### Macromolecular systems and pathways
 
@@ -148,10 +155,11 @@ Note that some tools are *holistic*, meaning that will run on all samples or all
 
 ### Plasmids
 
-* [**plasmidfinder**](https://bitbucket.org/genomicepidemiology/plasmidfinder/src/master/) identifies and types plasmid replicons in whole-genome sequencing data [paper](https://doi.org/10.1007/978-1-4939-9877-7_20)
 * [**plasforest**](https://github.com/leaemiliepradier/PlasForest) is a random forest classifier of contigs to identify contigs of plasmid origin in contig and scaffold genomes [paper](https://doi.org/10.1186/s12859-021-04270-w)
-* :construction: [**deeplasmid**](https://github.com/wandreopoulos/deeplasmid) Separates plasmids from chromosomal sequences (ML). ([paper](https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkab1115/6454267))
 * [**mobsuite**](https://github.com/phac-nml/mob-suite) allows for clustering, reconstruction and typing of plasmids from draft assemblies ([paper](https://doi.org/10.1099/mgen.0.000206))
+* :construction: [**oritfinder**](https://doi.org/10.1093/nar/gky352) identifies origin of transfers in DNA sequences of bacterial mobile genetic elements ([paper](http://bioinfo-mml.sjtu.edu.cn/oriTfinder))
+* :construction: [**deeplasmid**](https://github.com/wandreopoulos/deeplasmid) Separates plasmids from chromosomal sequences (ML). ([paper](https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkab1115/6454267))
+* :construction: [**plasmidfinder**](https://bitbucket.org/genomicepidemiology/plasmidfinder/src/master/) identifies and types plasmid replicons in whole-genome sequencing data [paper](https://doi.org/10.1007/978-1-4939-9877-7_20)
 
 ### Viruses
 
