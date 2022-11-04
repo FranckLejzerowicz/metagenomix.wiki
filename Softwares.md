@@ -34,7 +34,7 @@ Note that some tools are *holistic*, meaning that will run on all samples or all
 * [**bowtie2**](https://github.com/BenLangmead/bowtie2) Perform sequence alignment against custom, bowtie2-formatted databases ([paper](https://doi.org/10.1038/nmeth.1923))
 * :construction: [**salmon**](https://github.com/COMBINE-lab/salmon) Wicked-fast transcript quantification from RNA-seq data [paper](https://doi.org/10.1038/nmeth.4197)
 * :construction: [**kallisto**](https://github.com/pachterlab/kallisto) quantifying abundances of transcripts from RNA-Seq data and other sequencing reads using pseudoalignment ([paper](https://doi.org/10.1038/nbt.3519))
-* :construction: [**mapping**] was developed for `metagenomix` specifically to align reads using different aligners, such as [BWA](https://bio-bwa.sourceforge.net), [bowtie2](https://bowtie-bio.sourceforge.net/bowtie2/index.shtml), [minimap2](https://github.com/lh3/minimap2)
+* :construction: **`mapping`** was developed for `metagenomix` specifically to align reads using different aligners, such as [BWA](https://bio-bwa.sourceforge.net), [bowtie2](https://bowtie-bio.sourceforge.net/bowtie2/index.shtml), [minimap2](https://github.com/lh3/minimap2)
 
 # Profiling
 
