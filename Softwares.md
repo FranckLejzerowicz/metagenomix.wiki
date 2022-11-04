@@ -55,10 +55,6 @@ Note that some tools are *holistic*, meaning that will run on all samples or all
 * :construction: [**ngless**](https://github.com/ngless-toolkit/ngless) is a domain-specific language for next-generation sequencing data processing ([paper](https://doi.org/10.1186/s40168-019-0684-8))
 * :construction: [**eggnogmapper**](https://github.com/eggnogdb/eggnog-mapper) uses precomputed orthologous groups and phylogenies from the eggNOG database (http://eggnog5.embl.de) to transfer functional information from fine-grained orthologs only ([paper](https://doi.org/10.1093/molbev/msab293))
 
-# Read mapping
-
-* :construction: [**mapping**]() 
-
 # Pooling
 
 * [**pooling**](https://github.com/FranckLejzerowicz/metagenomix/blob/main/metagenomix/doc/pooling.md): please read about the [pooling mechanism](https://github.com/FranckLejzerowicz/metagenomix/blob/main/metagenomix/doc/tutorials/code/core/commands.md#pooling))
