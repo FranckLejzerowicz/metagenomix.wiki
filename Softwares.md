@@ -84,10 +84,10 @@ Note that some tools are *holistic*, meaning that will run on all samples or all
   - [**metawrap_quantify**](https://github.com/bxlab/metaWRAP/blob/master/Module_descriptions.md) Estimate bin abundance across samples
   - [**metawrap_classify**](https://github.com/bxlab/metaWRAP/blob/master/Module_descriptions.md) Conservative but accurate taxonomy prediction for bins
   - [**metawrap_annotate**](https://github.com/bxlab/metaWRAP/blob/master/Module_descriptions.md) Functionally annotate genes in a set of bins
+* [**binspreader**](https://github.com/ablab/spades/releases/tag/binspreader-recombseq) refine metagenome-assembled genomes (MAGs) obtained from existing tools ([paper](https://doi.org/10.1016/j.isci.2022.104770))
+* [**yamb**](https://github.com/laxeye/YAMB) Yet Another Metagenome Binner - semi-automatic pipeline for metagenomic contigs binning. ([paper](https://www.biorxiv.org/content/10.1101/521286v1))
 * :construction: [**groopm**](https://github.com/Ecogenomics/GroopM) Metagenomic binning suite. ([paper](https://peerj.com/articles/603/))
-* :construction: [**yamb**](https://github.com/laxeye/YAMB) Yet Another Metagenome Binner - semi-automatic pipeline for metagenomic contigs binning. ([paper](https://www.biorxiv.org/content/10.1101/521286v1))
 * :construction: [**vamb**](https://github.com/RasmussenLab/) Variational autoencoder for metagenomic binning. ([paper](https://www.nature.com/articles/s41587-020-00777-4))
-* :construction: [**binspreader**](https://github.com/ablab/spades/releases/tag/binspreader-recombseq) refine metagenome-assembled genomes (MAGs) obtained from existing tools ([paper](https://doi.org/10.1016/j.isci.2022.104770))
 * :construction: [**mycc**](https://sourceforge.net/projects/sb2nhri/files/MyCC/) combines genomic signatures, marker genes and optional contig coverages within one or multiple samples ([paper](https://doi.org/10.1038/srep24175))
 
 # Annotation
@@ -133,6 +133,7 @@ Note that some tools are *holistic*, meaning that will run on all samples or all
 * [**metamarc**](https://github.com/lakinsm/meta-marc) is a set of profile Hidden Markov Models developed for the purpose of screening and profiling resistance genes in DNA-based metagenomic data ([paper](https://doi.org/10.1038/s42003-019-0545-9))
 * [**karga**](https://github.com/DataIntellSystLab/KARGA) is a k-mer-based antibiotic gene resistance analyzer, a multi-platform Java toolkit for identifying ARGs from metagenomic short read data ([paper](https://ieeexplore.ieee.org/document/9508479))
 * [**kargva**](https://github.com/DataIntellSystLab/KARGVA) identifies antibiotic resistance from sequencing data conferred by point mutations in bacterial genes ([paper](https://ieeexplore.ieee.org/document/9508479))
+* [**abritamr**](https://github.com/MDU-PHL/abritamr) runs AMRfinderPlus and collates results into functional classes ([paper](https://doi.org/10.1038/s41467-022-35713-4))
 * :construction: [**amrfinderplus**](https://github.com/ncbi/amr/wiki) Identify acquired ARGs in bacterial protein and/or assembled nucleotide sequences as well as known resistance-associated point mutations for several taxa. ([paper](https://doi.org/10.1038%2Fs41598-021-91456-0))
 * :construction: [**abricate**](https://github.com/tseemann/abricate) allows for mass screening of contigs for antimicrobial resistance or virulence genes (no paper)
 * [**metacompare**](https://github.com/minoh0201/MetaCompare) estimate potential for ARGs to be disseminated into human pathogens from a given environmental sample using resistome risk prioritization ([paper](https://doi.org/10.1093/femsec/fiy079))
@@ -148,6 +149,7 @@ Note that some tools are *holistic*, meaning that will run on all samples or all
 ### Macromolecular systems and pathways
 
 * [**macsyfinder**](https://github.com/gem-pasteur/macsyfinder) detects macromolecular systems in protein datasets using systems modelling and similarity search ([paper](https://doi.org/10.1371/journal.pone.0110726))
+* :cyclone: [**diting**](https://github.com/xuechunxu/DiTing) infers and compares biogeochemical pathways in metagenomic data ([paper](https://doi.org/10.3389/fmicb.2021.698286))
 * :construction: [**tmhmm**](https://services.healthtech.dtu.dk/service.php?TMHMM-2.0) Prediction of transmembrane helices in proteins. ([paper](https://www.sciencedirect.com/science/article/abs/pii/S0022283600943158?via%3Dihub))
 * :construction: [**ioncom**](https://zhanggroup.org/IonCom/) Ligand-specific method for small ligand (including metal and acid radical ions) binding site prediction. ([paper](https://academic.oup.com/bioinformatics/article/32/21/3260/2415108?login=true))
 
