@@ -53,7 +53,7 @@ Note that some tools are *holistic*, meaning that will run on all samples or all
 * :construction: [**mocat2**](https://mocat.embl.de/) Taxonomic and functional abundance profiling, reads assembler and gene prediction. ([paper](https://academic.oup.com/bioinformatics/article/32/16/2520/1743334))
 * :construction: [**motus**](https://github.com/motu-tool/mOTUs) estimates relative taxonomic abundance of known and currently unknown microbial community members using metagenomic shotgun sequencing data ([paper](https://doi.org/10.1038/s41467-019-08844-4))
 * :construction: [**ngless**](https://github.com/ngless-toolkit/ngless) is a domain-specific language for next-generation sequencing data processing ([paper](https://doi.org/10.1186/s40168-019-0684-8))
-* :construction: [**eggnogmapper**](https://github.com/eggnogdb/eggnog-mapper) uses precomputed orthologous groups and phylogenies from the eggNOG database (http://eggnog5.embl.de) to transfer functional information from fine-grained orthologs only ([paper](https://doi.org/10.1093/molbev/msab293))
+
 
 # Pooling
 
@@ -98,10 +98,11 @@ Note that some tools are *holistic*, meaning that will run on all samples or all
 
 ### Protein annotation
 
-* [**rundbcan**](https://github.com/linnabrown/run_dbcan) Search for CAZymes ([paper](https://doi.org/10.1093/nar/gkx894))
 * The following two *search_* analyses were developed for `metagenomix` specifically:
   * :construction: [**search_diamond**](https://github.com/FranckLejzerowicz/metagenomix/blob/fe55f40528488696008cbf5c564184cbf679f2bf/metagenomix/tools/annotation.py#L690) uses [diamond](https://github.com/bbuchfink/diamond) to align predicted protein data to custom, DIAMOND-formatted databases ([paper](https://doi.org/10.1038/s41592-021-01101-x)) ([more info](link))
   * :construction: [**search_hmmer**](https://github.com/FranckLejzerowicz/metagenomix/blob/fe55f40528488696008cbf5c564184cbf679f2bf/metagenomix/tools/annotation.py#L736) uses [hmmsearch](http://hmmer.org/documentation.html) to detect proteins domain using custom, hmm profile databases ([paper](https://doi.org/10.1371/journal.pcbi.1002195)) ([more info](link))
+* [**eggnogmapper**](https://github.com/eggnogdb/eggnog-mapper) uses precomputed orthologous groups and phylogenies from the eggNOG database (http://eggnog5.embl.de) to transfer functional information from fine-grained orthologs only ([paper](https://doi.org/10.1093/molbev/msab293))
+* :construction: [**rundbcan**](https://github.com/linnabrown/run_dbcan) Search for CAZymes ([paper](https://doi.org/10.1093/nar/gkx894))
 * :construction: [**metaclade2**](http://gitlab.lcqb.upmc.fr/vicedomini/metaclade2) Multi-source domain annotation. ([paper](https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-018-0532-2))
 * :construction: [**grasp2**](https://sourceforge.net/projects/grasp2/) is a gene-centric homolog search tool ([paper](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-019-2818-1))
 * :construction: [**signalp**](https://services.healthtech.dtu.dk/service.php?SignalP-6.0) predicts the presence of signal peptides and location of their cleavage sites in proteins ([paper](https://link.springer.com/article/10.1007/s10930-019-09838-3))
