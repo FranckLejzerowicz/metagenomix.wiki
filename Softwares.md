@@ -174,8 +174,10 @@ Note that some tools are *holistic*, meaning that will run on all samples or all
 # Genome operation
 
 * :cyclone: [**drep**](https://github.com/MrOlm/drep) dereplicates the binned genomes to obtain MAGs across samples ([paper](https://doi.org/10.1038/ismej.2017.126))
+* :construction: [**skani**](https://github.com/bluenote-1577/skani) computes fast, robust ANI and aligned fraction for metagenomic genomes and contigs [paper](https://doi.org/10.1101/2023.01.18.524587)
 
 # Genome quality check and annotation
+
 
 * [**checkm**](https://github.com/Ecogenomics/CheckM) provides a set of tools for assessing the quality of genomes recovered from isolates, single cells, or metagenomes ([paper](https://doi.org/10.1101/gr.186072.114))
   - [**checkm_tetra**](https://github.com/Ecogenomics/CheckM/wiki/Utility-Commands#tetra) calculates tetranucleotide signature of sequences
