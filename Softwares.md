@@ -35,10 +35,20 @@ Note that some tools are *holistic*, meaning that will run on all samples or all
 * [**minimap2**](https://github.com/lh3/minimap2) aligns DNA or mRNA sequences against a large reference database ([paper](https://doi.org/10.1093/bioinformatics/bty191))
 * :construction: [**salmon**](https://github.com/COMBINE-lab/salmon) Wicked-fast transcript quantification from RNA-seq data [paper](https://doi.org/10.1038/nmeth.4197)
 * :construction: [**kallisto**](https://github.com/pachterlab/kallisto) quantifying abundances of transcripts from RNA-Seq data and other sequencing reads using pseudoalignment ([paper](https://doi.org/10.1038/nbt.3519))
-* **`*mapping_*`** is developed for `metagenomix` to align specific [preprocessing](https://github.com/FranckLejzerowicz/metagenomix/wiki/Softwares#pre-processing) reads using different aligners, such as [BWA](https://bio-bwa.sourceforge.net), [bowtie2](https://bowtie-bio.sourceforge.net/bowtie2/index.shtml), [minimap2](https://github.com/lh3/minimap2):
-  - **mapping_fastp** will map the [**fastp**](https://github.com/FranckLejzerowicz/metagenomix/wiki/Softwares#pre-processing) reads (if obtained in the pipeline configuration)
-  - **mapping_filtering** will map the [**filtering**](https://github.com/FranckLejzerowicz/metagenomix/wiki/Softwares#sequence-filtering) reads (if obtained in the pipeline configuration)
+
+# Reads mapping
+
+For this general task were developed two "softwares" (i.e., names to add in the [pipeline configuration file](https://github.com/FranckLejzerowicz/metagenomix/blob/main/metagenomix/doc/pipeline.md)) to align the sequences obtained as output of any step onto the sequences obtained as output of another step (as long as both outputs are generated first in the order of pipeline config):
+* **mapping_\*** will align the specific [preprocessing](https://github.com/FranckLejzerowicz/metagenomix/wiki/Softwares#pre-processing) reads specified as suffix, using different aligners, such as [BWA](https://bio-bwa.sourceforge.net), [bowtie2](https://bowtie-bio.sourceforge.net/bowtie2/index.shtml), [minimap2](https://github.com/lh3/minimap2) (see [user-parameters configuration file](https://github.com/FranckLejzerowicz/metagenomix/blob/main/metagenomix/doc/parameters.md)):
+  - **mapping_fastp** will map the (suffix=) [**fastp**](https://github.com/FranckLejzerowicz/metagenomix/wiki/Softwares#pre-processing) reads (if obtained in the pipeline configuration)
+  - **mapping_filtering** will map the (suffix=) [**filtering**](https://github.com/FranckLejzerowicz/metagenomix/wiki/Softwares#sequence-filtering) reads (if obtained in the pipeline configuration)
   - **mapping_<etc>** ...
+* **pysam_\*** can only be used after **mapping_\***, as it is meant to count the mapped reads, but this is possible for any target specified as suffix:
+  - ***pysam** (default: no suffix) will count reads for each of the entries used as reference for the above **mapping** (e.g., reads per contig, if **mapping_fastp** was done on an assembly).
+  - ***pysam_prodigal** (suffix: [**prodigal**](https://github.com/FranckLejzerowicz/metagenomix/wiki/Softwares#protein-prediction)) will count reads for each of the proteins predicted based on the contigs used as reference (if **mapping_fastp** was done on the assembly used to predict protein).
+  - ***pysam_metawrap_refine** (suffix: [**metawrap_refine**](https://github.com/FranckLejzerowicz/metagenomix/wiki/Softwares#binning)) will count reads for each of the refined bins obtained from the contigs (if **mapping_fastp** was done on the assembly used to bin).
+
+
 
 # Profiling
 
