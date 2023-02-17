@@ -35,9 +35,9 @@ Note that some tools are *holistic*, meaning that will run on all samples or all
 * [**minimap2**](https://github.com/lh3/minimap2) aligns DNA or mRNA sequences against a large reference database ([paper](https://doi.org/10.1093/bioinformatics/bty191))
 * :construction: [**salmon**](https://github.com/COMBINE-lab/salmon) Wicked-fast transcript quantification from RNA-seq data [paper](https://doi.org/10.1038/nmeth.4197)
 * :construction: [**kallisto**](https://github.com/pachterlab/kallisto) quantifying abundances of transcripts from RNA-Seq data and other sequencing reads using pseudoalignment ([paper](https://doi.org/10.1038/nbt.3519))
-* [**`*mapping_*`**] is developed for `metagenomix` to align specific [preprocessing](https://github.com/FranckLejzerowicz/metagenomix/wiki/Softwares#pre-processing) reads using different aligners, such as [BWA](https://bio-bwa.sourceforge.net), [bowtie2](https://bowtie-bio.sourceforge.net/bowtie2/index.shtml), [minimap2](https://github.com/lh3/minimap2):
-  - **mapping_fastp** will map the [**fastp**](https://github.com/FranckLejzerowicz/metagenomix/wiki/Softwares#pre-processing) read (if obtained in the pipeline configuration)
-  - **mapping_filtering** will map the [**filtering**](https://github.com/FranckLejzerowicz/metagenomix/wiki/Softwares#sequence-filtering) read (if obtained in the pipeline configuration)
+* **`*mapping_*`** is developed for `metagenomix` to align specific [preprocessing](https://github.com/FranckLejzerowicz/metagenomix/wiki/Softwares#pre-processing) reads using different aligners, such as [BWA](https://bio-bwa.sourceforge.net), [bowtie2](https://bowtie-bio.sourceforge.net/bowtie2/index.shtml), [minimap2](https://github.com/lh3/minimap2):
+  - **mapping_fastp** will map the [**fastp**](https://github.com/FranckLejzerowicz/metagenomix/wiki/Softwares#pre-processing) reads (if obtained in the pipeline configuration)
+  - **mapping_filtering** will map the [**filtering**](https://github.com/FranckLejzerowicz/metagenomix/wiki/Softwares#sequence-filtering) reads (if obtained in the pipeline configuration)
   - **mapping_<etc>** ...
 
 # Profiling
