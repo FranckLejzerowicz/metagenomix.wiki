@@ -16,7 +16,7 @@ Note that some tools are *holistic*, meaning that will run on all samples or all
 * [**cutadapt**](https://github.com/marcelm/cutadapt) finds and removes adapter sequences, primers, poly-A tails and other types of unwanted sequence from your high-throughput sequencing reads ([paper](https://doi.org/10.7717/peerj.3720))
 * [**kneadata**](https://github.com/biobakery/kneaddata) performs quality control on metagenomic and metatranscriptomic sequencing data.
 * [**hifiadapterfilt**](https://github.com/sheinasim/HiFiAdapterFilt) Convert .bam to .fastq and remove reads with remnant PacBio adapter sequences ([paper](https://doi.org/10.1186/s12864-022-08375-1))
-* :construction: [**mapdamage2**](https://ginolhac.github.io/mapDamage/) tracks and quantify damage patterns in ancient DNA sequences ([paper](https://doi.org/10.1093/bioinformatics/btt193))
+* [**mapdamage2**](https://ginolhac.github.io/mapDamage/) tracks and quantify damage patterns in ancient DNA sequences ([paper](https://doi.org/10.1093/bioinformatics/btt193))
 
 # Ecological distance measure
 
