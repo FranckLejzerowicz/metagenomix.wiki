@@ -130,6 +130,7 @@ For this general task were developed two "softwares" (i.e., names to add in the 
 ### Repeats
 
 * [**trf**](https://github.com/Benson-Genomics-Lab/TRF) analyzes DNA sequences to find tandem repeats ([paper](https://doi.org/10.1093/nar/27.2.573))
+* :construction: [**kmerssr**](https://github.com/ridgelab/Kmer-SSR) finds Simple Sequence Repeats (SSRs) in a sequence (presumably of DNA or RNA) ([paper](https://doi.org/10.1093/bioinformatics/btx538))
 
 ### Circularity
 
