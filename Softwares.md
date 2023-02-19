@@ -85,6 +85,7 @@ For this general task were developed two "softwares" (i.e., names to add in the 
 * [**necat**](https://github.com/xiaochuanle/necat) is an error correction and de-novo assembly tool for Nanopore long noisy reads ([paper](https://doi.org/10.1038/s41467-020-20236-7))
 * [**megahit**](https://github.com/voutcn/megahit) is an ultra-fast and memory-efficient NGS assembler ([paper](https://doi.org/10.1093/bioinformatics/btv033))
 * [**unicycler**](https://github.com/rrwick/Unicycler) is a hybrid assembly pipeline for bacterial genomes ([paper](https://doi.org/10.1371/journal.pcbi.1005595))
+* [**metamic**](https://github.com/ZhaoXM-Lab/metaMIC) identifies and corrects misassemblies of (meta)genomic assemblies ([paper](https://doi.org/10.1186/s13059-022-02810-y))
 * :construction: [**mac**](https://github.com/bioinfomaticsCSU/MAC) Merging assemblies by using adjacency algebraic model and classification. [paper](https://doi.org/10.3389/fgene.2019.01396)
 
 # Binning
@@ -125,6 +126,10 @@ For this general task were developed two "softwares" (i.e., names to add in the 
 ### rRNA
 
 * [**barrnap**](https://github.com/tseemann/barrnap) predicts the location of ribosomal RNA genes in genomes (no paper)
+
+### Repeats
+
+* [**trf**](https://github.com/Benson-Genomics-Lab/TRF) analyzes DNA sequences to find tandem repeats ([paper](https://doi.org/10.1093/nar/27.2.573))
 
 ### Circularity
 
