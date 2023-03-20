@@ -180,7 +180,7 @@ For this general task were developed two "softwares" (i.e., names to add in the 
 * [**mobsuite**](https://github.com/phac-nml/mob-suite) allows for clustering, reconstruction and typing of plasmids from draft assemblies ([paper](https://doi.org/10.1099/mgen.0.000206))
 * :construction: [**oritfinder**](https://doi.org/10.1093/nar/gky352) identifies origin of transfers in DNA sequences of bacterial mobile genetic elements ([paper](http://bioinfo-mml.sjtu.edu.cn/oriTfinder))
 * :construction: [**deeplasmid**](https://github.com/wandreopoulos/deeplasmid) Separates plasmids from chromosomal sequences (ML). ([paper](https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkab1115/6454267))
-* :construction: [**plasmidfinder**](https://bitbucket.org/genomicepidemiology/plasmidfinder/src/master/) identifies and types plasmid replicons in whole-genome sequencing data [paper](https://doi.org/10.1007/978-1-4939-9877-7_20)
+* [**plasmidfinder**](https://bitbucket.org/genomicepidemiology/plasmidfinder/src/master/) identifies and types plasmid replicons in whole-genome sequencing data [paper](https://doi.org/10.1007/978-1-4939-9877-7_20)
 
 ### Viruses
 
