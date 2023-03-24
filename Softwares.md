@@ -52,7 +52,8 @@ For this general task were developed two "softwares" (i.e., names to add in the 
 
 # Profiling
 
-* [**midas**](https://github.com/snayfach/MIDAS) is an integrated pipeline that leverages >30,000 reference genomes to estimate bacterial species abundance and strain-level genomic variation, including gene content and SNPs, from shotgun metagnomes ([paper](https://doi.org/10.1101/gr.201863.115))
+* [**midas**](https://github.com/snayfach/MIDAS) is an integrated pipeline that leverages >30,000 reference genomes to estimate bacterial species abundance and strain-level genomic variation, including gene content and SNPs, from shotgun metagenomes ([paper](https://doi.org/10.1101/gr.201863.115))
+* [**midas2**](https://github.com/czbiohub/MIDAS2) integrated pipeline for profiling strain-level genomic variations in shotgun metagenomic data (same workflow as MIDAS but uses larger MIDAS Reference Databases (MIDASDBs), faster and more scalable ([paper](https://doi.org/10.1093/bioinformatics/btac713))
 * [**kraken2**](https://github.com/DerrickWood/kraken2) is a taxonomic sequence classifier that assigns taxonomic labels to DNA sequences ([paper](https://doi.org/10.1186/s13059-019-1891-0))
 * [**bracken**](https://github.com/jenniferlu717/Bracken) is a highly accurate statistical method that computes the abundance of species in DNA sequences from a metagenomics sample ([paper](https://doi.org/10.7717/peerj-cs.104))
 * :construction: [**humann**](https://huttenhower.sph.harvard.edu/humann/) Abundance profiling of microbial taxa and metabolic pathways. ([paper](https://elifesciences.org/articles/65088))
