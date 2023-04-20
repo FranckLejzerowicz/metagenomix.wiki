@@ -43,7 +43,7 @@ For this general task were developed two "softwares" (i.e., names to add in the 
   - **mapping_fastp** will map the (suffix=) [**fastp**](https://github.com/FranckLejzerowicz/metagenomix/wiki/Softwares#pre-processing) reads (if obtained in the pipeline configuration)
   - **mapping_filtering** will map the (suffix=) [**filtering**](https://github.com/FranckLejzerowicz/metagenomix/wiki/Softwares#sequence-filtering) reads (if obtained in the pipeline configuration)
   - **mapping_<etc>** ...
-* **pysam_\*** can only be used after **mapping_\***, as it is meant to count the mapped reads, but this is possible for any target specified as suffix:
+* **[pysam](https://pysam.readthedocs.io/en/latest/api.html)_\*** can only be used after **mapping_\***, as it is meant to count the mapped reads, but this is possible for any target specified as suffix ([docs](https://github.com/pysam-developers/pysam)):
   - ***pysam** (default: no suffix) will count reads for each of the entries used as reference for the above **mapping** (e.g., reads per contig, if **mapping_fastp** was done on an assembly).
   - ***pysam_prodigal** (suffix: [**prodigal**](https://github.com/FranckLejzerowicz/metagenomix/wiki/Softwares#protein-prediction)) will count reads for each of the proteins predicted based on the contigs used as reference (if **mapping_fastp** was done on the assembly used to predict protein).
   - ***pysam_metawrap_refine** (suffix: [**metawrap_refine**](https://github.com/FranckLejzerowicz/metagenomix/wiki/Softwares#binning)) will count reads for each of the refined bins obtained from the contigs (if **mapping_fastp** was done on the assembly used to bin).
