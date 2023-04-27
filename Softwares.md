@@ -67,7 +67,7 @@ For this general task were developed two "softwares" (i.e., names to add in the 
 * :construction: [**mocat2**](https://mocat.embl.de/) Taxonomic and functional abundance profiling, reads assembler and gene prediction. ([paper](https://academic.oup.com/bioinformatics/article/32/16/2520/1743334))
 * :construction: [**motus**](https://github.com/motu-tool/mOTUs) estimates relative taxonomic abundance of known and currently unknown microbial community members using metagenomic shotgun sequencing data ([paper](https://doi.org/10.1038/s41467-019-08844-4))
 * :construction: [**ngless**](https://github.com/ngless-toolkit/ngless) is a domain-specific language for next-generation sequencing data processing ([paper](https://doi.org/10.1186/s40168-019-0684-8))
-
+* :construction: [**ngmetaprofiler**](https://github.com/ngless-toolkit/ng-meta-profiler) is NGLess with less work ([paper](https://doi.org/10.1186/s40168-019-0684-8))
 
 # Pooling
 
@@ -137,6 +137,7 @@ For this general task were developed two "softwares" (i.e., names to add in the 
 ### Circularity
 
 * [**ccfind**](https://github.com/yosuken/ccfind) detect circular complete genomes with clues of terminal redundancy, originally designed for identification of complete virus genomes from metagenome assembly ([paper](https://doi.org/10.1128/mSphere.00359-16))
+* [**circlator**](https://github.com/sanger-pathogens/circlator) circularizes genome assemblies ([paper](https://doi.org/10.1186/s13059-015-0849-0))
 
 ### Eukaryotic sequences
 
