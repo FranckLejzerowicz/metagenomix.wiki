@@ -149,6 +149,7 @@ For this general task were developed two "softwares" (i.e., names to add in the 
 ### Antibiotic-resistance genes
 
 * :cyclone: [**antismash**](https://github.com/antismash) allows the rapid genome-wide identification, annotation and analysis of secondary metabolite biosynthesis gene clusters in bacterial and fungal genomes ([paper](https://doi.org/10.1093/nar/gkab335))
+* [**staramr**](https://github.com/phac-nml/staramr) scans genome contigs against the ResFinder, PlasmidFinder, and PointFinder databases ([paper](https://doi.org/10.3390/microorganisms10020292))
 * [**deeparg**](https://bitbucket.org/gusphdproj/deeparg-ss/src/master/) predicts ARGs from metagenomes using deep learning ([paper](https://doi.org/10.1186/s40168-018-0401-z))
   - [deeparg_predict](https://bitbucket.org/gusphdproj/deeparg-ss/src/master/) `deeparg predict` module only
   - [deeparg_short](https://bitbucket.org/gusphdproj/deeparg-ss/src/master/) `deeparg short_reads_pipeline` module only
