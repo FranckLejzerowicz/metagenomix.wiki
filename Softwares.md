@@ -61,7 +61,7 @@ For this general task were developed two "softwares" (i.e., names to add in the 
 * [**shogun**](https://github.com/knights-lab/SHOGUN) is a modular, accurate and scalable framework for microbiome quantification ([paper](https://doi.org/10.1093/bioinformatics/btaa277))
 * :cyclone: [**woltka**](https://github.com/qiyunzhu/woltka) is a versatile program for determining the structure and functional capacity of microbiomes ([paper](https://doi.org/10.1128/msystems.00167-22))
 * :construction: [**metaxa2**](https://microbiology.se/software/metaxa2/) improves the identification and taxonomic classification of small and large subunit rRNA in metagenomic data ([paper](https://doi.org/10.1111/1755-0998.12399))
-* :construction: [**phylophlan**](https://huttenhower.sph.harvard.edu/phylophlan/) ([paper](https://www.nature.com/articles/s41467-020-16366-7))
+* :construction: [**phylophlan**](https://huttenhower.sph.harvard.edu/phylophlan/) is an integrated pipeline for large-scale phylogenetic profiling of genomes and metagenomes ([paper](https://www.nature.com/articles/s41467-020-16366-7))
 * :construction: [**phyloflash**](http://hrgv.github.io/phyloFlash/) Reconstruct the SSU rRNAs and explore phylogenetic composition of an illumina (meta)genomic dataset. ([paper](https://journals.asm.org/doi/10.1128/mSystems.00920-20))
 * :construction: [**metamarker**]()
 * :construction: [**mocat2**](https://mocat.embl.de/) Taxonomic and functional abundance profiling, reads assembler and gene prediction. ([paper](https://academic.oup.com/bioinformatics/article/32/16/2520/1743334))
