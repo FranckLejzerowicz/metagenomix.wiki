@@ -67,7 +67,7 @@ For this general task were developed two "softwares" (i.e., names to add in the 
 * :construction: [**mocat2**](https://mocat.embl.de/) Taxonomic and functional abundance profiling, reads assembler and gene prediction. ([paper](https://academic.oup.com/bioinformatics/article/32/16/2520/1743334))
 * :construction: [**motus**](https://github.com/motu-tool/mOTUs) estimates relative taxonomic abundance of known and currently unknown microbial community members using metagenomic shotgun sequencing data ([paper](https://doi.org/10.1038/s41467-019-08844-4))
 * :construction: [**ngless**](https://github.com/ngless-toolkit/ngless) is a domain-specific language for next-generation sequencing data processing ([paper](https://doi.org/10.1186/s40168-019-0684-8))
-* :construction: [**ngmetaprofiler**](https://github.com/ngless-toolkit/ng-meta-profiler) is NGLess with less work ([paper](https://doi.org/10.1186/s40168-019-0684-8))
+* :construction: [**kaiju**](https://github.com/bioinformatics-centre/kaiju) is a fast and sensitive taxonomic classifier for metagenomics ([paper](https://doi.org/10.1038/ncomms11257))
 
 # Pooling
 
