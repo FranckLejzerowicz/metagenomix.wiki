@@ -214,6 +214,7 @@ For this general task were developed two "softwares" (i.e., names to add in the 
   - [**checkm_unbinned**](https://github.com/Ecogenomics/CheckM/wiki/Utility-Commands#unbinned) is useful to determine which sequences for an assembly were not binned
 * [**checkm2**](https://github.com/chklovski/CheckM2) assesses the quality of metagenome-derived genome bins using machine learning ([paper](https://doi.org/10.1101/2022.07.11.499243))
 * :construction: [**gtdbtk**](https://ecogenomics.github.io/GTDBTk/index.html) allows for the taxonomic classification of bacterial and archaeal genomes based on [GTDB](https://gtdb.ecogenomic.org/). ([paper](https://academic.oup.com/bioinformatics/article/36/6/1925/5626182))
+* :construction: [**busco**](https://gitlab.com/ezlab/busco/-/releases#5.4.6) assesses genome assembly and annotation completeness with Benchmarking Universal Single-Copy Orthologs ([paper](https://doi.org/10.1002/cpz1.323))
 
 # Strain-level analysis
 
