@@ -218,7 +218,7 @@ For this general task were developed two "softwares" (i.e., names to add in the 
 
 # Strain-level analysis
 
-* [**lorikeet**]() is a within-species variant analysis pipeline for metagenomic communities that utilizes both long and short reads (no paper)
+* [**lorikeet**](https://github.com/rhysnewell/Lorikeet) is a within-species variant analysis pipeline for metagenomic communities that utilizes both long and short reads (no paper)
   - [**lorikeet_call**](https://rhysnewell.github.io/Lorikeet/usage/variant_calling) for reassembly-based variant calling only
   - [**lorikeet_consensus**](https://rhysnewell.github.io/Lorikeet/usage) for genomes consensus only
   - [**lorikeet_genotype**](https://rhysnewell.github.io/Lorikeet/usage/genotyping) for genotyping and abundance only
