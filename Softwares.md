@@ -215,6 +215,14 @@ For this general task were developed two "softwares" (i.e., names to add in the 
 * [**checkm2**](https://github.com/chklovski/CheckM2) assesses the quality of metagenome-derived genome bins using machine learning ([paper](https://doi.org/10.1101/2022.07.11.499243))
 * :construction: [**gtdbtk**](https://ecogenomics.github.io/GTDBTk/index.html) allows for the taxonomic classification of bacterial and archaeal genomes based on [GTDB](https://gtdb.ecogenomic.org/). ([paper](https://academic.oup.com/bioinformatics/article/36/6/1925/5626182))
 * :construction: [**busco**](https://gitlab.com/ezlab/busco/-/releases#5.4.6) assesses genome assembly and annotation completeness with Benchmarking Universal Single-Copy Orthologs ([paper](https://doi.org/10.1002/cpz1.323))
+* :construction: [**pirate**](https://github.com/SionBayliss/PIRATE) identifies and classifies orthologous gene families in bacterial pangenomes over a wide range of sequence similarity thresholds ([paper](https://doi.org/10.1093/gigascience/giz119))
+* :construction: [**srst2**](https://github.com/katholt/srst2) reports the presence of Sequence Types and/or reference genes ([paper](https://doi.org/10.1186/s13073-014-0090-6))
+* :construction: [****]()  ([paper]())
+* :construction: [****]()  ([paper]())
+* :construction: [****]()  ([paper]())
+* :construction: [****]()  ([paper]())
+* :construction: [****]()  ([paper]())
+
 
 # Strain-level analysis
 
