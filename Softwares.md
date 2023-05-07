@@ -17,6 +17,7 @@ Note that some tools are *holistic*, meaning that will run on all samples or all
 * [**kneadata**](https://github.com/biobakery/kneaddata) performs quality control on metagenomic and metatranscriptomic sequencing data.
 * [**hifiadapterfilt**](https://github.com/sheinasim/HiFiAdapterFilt) Convert .bam to .fastq and remove reads with remnant PacBio adapter sequences ([paper](https://doi.org/10.1186/s12864-022-08375-1))
 * [**mapdamage2**](https://ginolhac.github.io/mapDamage/) tracks and quantify damage patterns in ancient DNA sequences ([paper](https://doi.org/10.1093/bioinformatics/btt193))
+* :construction: [**berokka**](https://github.com/tseemann/berokka) trims, circularises and orients long read bacterial genome assemblies (no paper yet)
 
 # Ecological distance measure
 
@@ -57,7 +58,6 @@ For this general task were developed two "softwares" (i.e., names to add in the 
 * [**kraken2**](https://github.com/DerrickWood/kraken2) is a taxonomic sequence classifier that assigns taxonomic labels to DNA sequences ([paper](https://doi.org/10.1186/s13059-019-1891-0))
 * [**bracken**](https://github.com/jenniferlu717/Bracken) is a highly accurate statistical method that computes the abundance of species in DNA sequences from a metagenomics sample ([paper](https://doi.org/10.7717/peerj-cs.104))
 * :construction: [**humann**](https://huttenhower.sph.harvard.edu/humann/) Abundance profiling of microbial taxa and metabolic pathways. ([paper](https://elifesciences.org/articles/65088))
-* [**metaphlan**](https://github.com/biobakery/MetaPhlAn/tree/3.0/) profiling the composition of microbial communities (Bacteria, Archaea and Eukaryotes) from metagenomic shotgun sequencing data (i.e. not 16S) with species-level ([paper](https://doi.org/10.7554/eLife.65088))
 * [**shogun**](https://github.com/knights-lab/SHOGUN) is a modular, accurate and scalable framework for microbiome quantification ([paper](https://doi.org/10.1093/bioinformatics/btaa277))
 * :cyclone: [**woltka**](https://github.com/qiyunzhu/woltka) is a versatile program for determining the structure and functional capacity of microbiomes ([paper](https://doi.org/10.1128/msystems.00167-22))
 * :construction: [**metaxa2**](https://microbiology.se/software/metaxa2/) improves the identification and taxonomic classification of small and large subunit rRNA in metagenomic data ([paper](https://doi.org/10.1111/1755-0998.12399))
@@ -68,6 +68,8 @@ For this general task were developed two "softwares" (i.e., names to add in the 
 * :construction: [**motus**](https://github.com/motu-tool/mOTUs) estimates relative taxonomic abundance of known and currently unknown microbial community members using metagenomic shotgun sequencing data ([paper](https://doi.org/10.1038/s41467-019-08844-4))
 * :construction: [**ngless**](https://github.com/ngless-toolkit/ngless) is a domain-specific language for next-generation sequencing data processing ([paper](https://doi.org/10.1186/s40168-019-0684-8))
 * :construction: [**kaiju**](https://github.com/bioinformatics-centre/kaiju) is a fast and sensitive taxonomic classifier for metagenomics ([paper](https://doi.org/10.1038/ncomms11257))
+* :construction: [**metaphlan4**](https://huttenhower.sph.harvard.edu/metaphlan/) profiles the composition of microbial communities (Bacteria, Archaea and Eukaryotes) from metagenomic shotgun sequencing data (i.e. not 16S) with species-level ([paper](https://doi.org/10.1038/s41587-023-01688-w))
+* :construction: [**closedref**](http://qiime.org/scripts/pick_closed_reference_otus.html) picks OTUs using a closed reference and constructs an OTU table ([paper](https://doi.org/10.1038/nmeth.f.303))
 
 # Pooling
 
@@ -88,6 +90,7 @@ For this general task were developed two "softwares" (i.e., names to add in the 
 * [**unicycler**](https://github.com/rrwick/Unicycler) is a hybrid assembly pipeline for bacterial genomes ([paper](https://doi.org/10.1371/journal.pcbi.1005595))
 * [**metamic**](https://github.com/ZhaoXM-Lab/metaMIC) identifies and corrects misassemblies of (meta)genomic assemblies ([paper](https://doi.org/10.1186/s13059-022-02810-y))
 * :construction: [**mac**](https://github.com/bioinfomaticsCSU/MAC) Merging assemblies by using adjacency algebraic model and classification. [paper](https://doi.org/10.3389/fgene.2019.01396)
+* :construction: [**tricycler**](https://github.com/rrwick/Trycycler) generates consensus long-read assemblies for bacterial genomes [paper](https://doi.org/10.1186/s13059-021-02483-z)
 
 # Binning
 
@@ -104,6 +107,8 @@ For this general task were developed two "softwares" (i.e., names to add in the 
 * :construction: [**groopm**](https://github.com/Ecogenomics/GroopM) Metagenomic binning suite. ([paper](https://peerj.com/articles/603/))
 * :construction: [**vamb**](https://github.com/RasmussenLab/) Variational autoencoder for metagenomic binning. ([paper](https://www.nature.com/articles/s41587-020-00777-4))
 * :construction: [**mycc**](https://sourceforge.net/projects/sb2nhri/files/MyCC/) combines genomic signatures, marker genes and optional contig coverages within one or multiple samples ([paper](https://doi.org/10.1038/srep24175))
+* :construction: [**semibin**](https://github.com/BigDataBiology/SemiBin) for binning with deep learning, handles both short and long reads ([paper](https://github.com/BigDataBiology/SemiBin))
+* :construction: [**metabinner**](https://github.com/ziyewang/MetaBinner) ensemble method to recover individual genomes from complex microbial communities ([paper](https://doi.org/10.1186/s13059-022-02832-6))
 
 # Annotation
 
@@ -120,6 +125,7 @@ For this general task were developed two "softwares" (i.e., names to add in the 
 * :construction: [**rundbcan**](https://github.com/linnabrown/run_dbcan) Search for CAZymes ([paper](https://doi.org/10.1093/nar/gkx894))
 * :construction: [**metaclade2**](http://gitlab.lcqb.upmc.fr/vicedomini/metaclade2) Multi-source domain annotation. ([paper](https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-018-0532-2))
 * :construction: [**grasp2**](https://sourceforge.net/projects/grasp2/) is a gene-centric homolog search tool ([paper](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-019-2818-1))
+* :construction: [**graspx**](https://sourceforge.net/projects/graspx/) is a guided reference-based assembler of short peptides ([paper](https://doi.org/10.1186/s12859-016-1119-1))
 * :construction: [**signalp**](https://services.healthtech.dtu.dk/service.php?SignalP-6.0) predicts the presence of signal peptides and location of their cleavage sites in proteins ([paper](https://link.springer.com/article/10.1007/s10930-019-09838-3))
 * :construction: [**itasser**](https://zhanggroup.org/I-TASSER/) predicts protein structure annotates function based on protein structure ([paper](https://www.nature.com/articles/nmeth.3213))
 * :construction: :cyclone: [**metamarker**](https://bitbucket.org/mkoohim/metamarker) is a *de novo* pipeline to discover novel metagenomic biomarkers. ([paper](https://doi.org/10.1093/bioinformatics/btz123))
@@ -165,6 +171,7 @@ For this general task were developed two "softwares" (i.e., names to add in the 
 * :construction: [**amrplusplus2**](https://github.com/meglab-metagenomics/amrplusplus_v2) is an easy to use app that identifies and characterizes resistance genes within sequence data ([paper](https://doi.org/10.1093/nar/gkw1009))
 * :construction: [**amrfinderplus**](https://github.com/ncbi/amr) find acquired antimicrobial resistance genes and some point mutations in protein or assembled nucleotide sequences ([paper](https://doi.org/10.1038/s41598-021-91456-0))
 * :construction: [**argsoap**](https://github.com/biofuture/Ublastx_stageone) annotates and classify antibiotic resistance gene-like sequences from metagenomic data ([paper](https://doi.org/10.1093/bioinformatics/bty053))
+* :construction: [**ariba**](https://github.com/sanger-pathogens/ariba) identifies antibiotic resistance genes by running local assemblies ([paper](https://doi.org/10.1099%2Fmgen.0.000131))
 
 ### Integrons
 
@@ -176,6 +183,10 @@ For this general task were developed two "softwares" (i.e., names to add in the 
 * :cyclone: [**diting**](https://github.com/xuechunxu/DiTing) infers and compares biogeochemical pathways in metagenomic data ([paper](https://doi.org/10.3389/fmicb.2021.698286))
 * :construction: [**tmhmm**](https://services.healthtech.dtu.dk/service.php?TMHMM-2.0) Prediction of transmembrane helices in proteins. ([paper](https://www.sciencedirect.com/science/article/abs/pii/S0022283600943158?via%3Dihub))
 * :construction: [**ioncom**](https://zhanggroup.org/IonCom/) Ligand-specific method for small ligand (including metal and acid radical ions) binding site prediction. ([paper](https://academic.oup.com/bioinformatics/article/32/21/3260/2415108?login=true))
+* :construction: [**deeptmhmm**](https://dtu.biolib.com/DeepTMHMM) is a deep learning model for transmembrane topology prediction and classification ([paper](https://doi.org/10.1101/2022.04.08.487609))
+
+
+
 
 ### Plasmids
 
