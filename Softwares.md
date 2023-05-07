@@ -34,7 +34,7 @@ Note that some tools are *holistic*, meaning that will run on all samples or all
 
 * [**bowtie2**](https://github.com/BenLangmead/bowtie2) Perform sequence alignment against custom, bowtie2-formatted databases ([paper](https://doi.org/10.1038/nmeth.1923))
 * [**minimap2**](https://github.com/lh3/minimap2) aligns DNA or mRNA sequences against a large reference database ([paper](https://doi.org/10.1093/bioinformatics/bty191))
-* :construction: [**salmon**](https://github.com/COMBINE-lab/salmon) Wicked-fast transcript quantification from RNA-seq data [paper](https://doi.org/10.1038/nmeth.4197)
+* :construction: [**salmon**](https://github.com/COMBINE-lab/salmon) Wicked-fast transcript quantification from RNA-seq data ([paper](https://doi.org/10.1038/nmeth.4197))
 * :construction: [**kallisto**](https://github.com/pachterlab/kallisto) quantifying abundances of transcripts from RNA-Seq data and other sequencing reads using pseudoalignment ([paper](https://doi.org/10.1038/nbt.3519))
 
 # Reads mapping
@@ -73,7 +73,7 @@ For this general task were developed two "softwares" (i.e., names to add in the 
 
 # Pooling
 
-* [**pooling**](https://github.com/FranckLejzerowicz/metagenomix/blob/main/metagenomix/doc/pooling.md): please read about the [pooling mechanism](https://github.com/FranckLejzerowicz/metagenomix/blob/main/metagenomix/doc/tutorials/code/core/commands.md#pooling))
+* [**pooling**](https://github.com/FranckLejzerowicz/metagenomix/blob/main/metagenomix/doc/pooling.md): please read about the [pooling mechanism](https://github.com/FranckLejzerowicz/metagenomix/blob/main/metagenomix/doc/tutorials/code/core/commands.md#pooling)
 
 # Assembling
 
@@ -89,8 +89,8 @@ For this general task were developed two "softwares" (i.e., names to add in the 
 * [**megahit**](https://github.com/voutcn/megahit) is an ultra-fast and memory-efficient NGS assembler ([paper](https://doi.org/10.1093/bioinformatics/btv033))
 * [**unicycler**](https://github.com/rrwick/Unicycler) is a hybrid assembly pipeline for bacterial genomes ([paper](https://doi.org/10.1371/journal.pcbi.1005595))
 * [**metamic**](https://github.com/ZhaoXM-Lab/metaMIC) identifies and corrects misassemblies of (meta)genomic assemblies ([paper](https://doi.org/10.1186/s13059-022-02810-y))
-* :construction: [**mac**](https://github.com/bioinfomaticsCSU/MAC) Merging assemblies by using adjacency algebraic model and classification. [paper](https://doi.org/10.3389/fgene.2019.01396)
-* :construction: [**tricycler**](https://github.com/rrwick/Trycycler) generates consensus long-read assemblies for bacterial genomes [paper](https://doi.org/10.1186/s13059-021-02483-z)
+* :construction: [**mac**](https://github.com/bioinfomaticsCSU/MAC) Merging assemblies by using adjacency algebraic model and classification. ([paper](https://doi.org/10.3389/fgene.2019.01396))
+* :construction: [**tricycler**](https://github.com/rrwick/Trycycler) generates consensus long-read assemblies for bacterial genomes ([paper](https://doi.org/10.1186/s13059-021-02483-z))
 
 # Binning
 
@@ -165,7 +165,7 @@ For this general task were developed two "softwares" (i.e., names to add in the 
 * [**kargva**](https://github.com/DataIntellSystLab/KARGVA) identifies antibiotic resistance from sequencing data conferred by point mutations in bacterial genes ([paper](https://ieeexplore.ieee.org/document/9508479))
 * [**abritamr**](https://github.com/MDU-PHL/abritamr) runs AMRfinderPlus and collates results into functional classes ([paper](https://doi.org/10.1038/s41467-022-35713-4))
 * :construction: [**amrfinderplus**](https://github.com/ncbi/amr/wiki) Identify acquired ARGs in bacterial protein and/or assembled nucleotide sequences as well as known resistance-associated point mutations for several taxa. ([paper](https://doi.org/10.1038%2Fs41598-021-91456-0))
-* :construction: [**abricate**](https://github.com/tseemann/abricate) allows for mass screening of contigs for antimicrobial resistance or virulence genes (no paper)
+* :construction: [**abricate**](https://github.com/tseemann/abricate) allows for mass screening of contigs for antimicrobial resistance or virulence genes (no paper yet)
 * [**metacompare**](https://github.com/minoh0201/MetaCompare) estimate potential for ARGs to be disseminated into human pathogens from a given environmental sample using resistome risk prioritization ([paper](https://doi.org/10.1093/femsec/fiy079))
 * :construction: [**resfinder**](https://bitbucket.org/genomicepidemiology/resfinder/src/master/) identifies acquired antimicrobial resistance genes in total or partial sequenced isolates of bacteria ([paper](https://doi.org/10.1093/jac/dkaa345))
 * :construction: [**amrplusplus2**](https://github.com/meglab-metagenomics/amrplusplus_v2) is an easy to use app that identifies and characterizes resistance genes within sequence data ([paper](https://doi.org/10.1093/nar/gkw1009))
@@ -185,12 +185,9 @@ For this general task were developed two "softwares" (i.e., names to add in the 
 * :construction: [**ioncom**](https://zhanggroup.org/IonCom/) Ligand-specific method for small ligand (including metal and acid radical ions) binding site prediction. ([paper](https://academic.oup.com/bioinformatics/article/32/21/3260/2415108?login=true))
 * :construction: [**deeptmhmm**](https://dtu.biolib.com/DeepTMHMM) is a deep learning model for transmembrane topology prediction and classification ([paper](https://doi.org/10.1101/2022.04.08.487609))
 
-
-
-
 ### Plasmids
 
-* [**plasforest**](https://github.com/leaemiliepradier/PlasForest) is a random forest classifier of contigs to identify contigs of plasmid origin in contig and scaffold genomes [paper](https://doi.org/10.1186/s12859-021-04270-w)
+* [**plasforest**](https://github.com/leaemiliepradier/PlasForest) is a random forest classifier of contigs to identify contigs of plasmid origin in contig and scaffold genomes ([paper](https://doi.org/10.1186/s12859-021-04270-w))
 * [**mobsuite**](https://github.com/phac-nml/mob-suite) allows for clustering, reconstruction and typing of plasmids from draft assemblies ([paper](https://doi.org/10.1099/mgen.0.000206))
 * [**plasmidfinder**](https://bitbucket.org/genomicepidemiology/plasmidfinder/src/master/) identifies and types plasmid replicons in whole-genome sequencing data ([paper](https://doi.org/10.1007/978-1-4939-9877-7_20))
 * :construction: [**oritfinder**](https://doi.org/10.1093/nar/gky352) identifies origin of transfers in DNA sequences of bacterial mobile genetic elements ([paper](http://bioinfo-mml.sjtu.edu.cn/oriTfinder))
@@ -209,7 +206,7 @@ For this general task were developed two "softwares" (i.e., names to add in the 
 # Genome operation
 
 * :cyclone: [**drep**](https://github.com/MrOlm/drep) dereplicates the binned genomes to obtain MAGs across samples ([paper](https://doi.org/10.1038/ismej.2017.126))
-* :construction: [**skani**](https://github.com/bluenote-1577/skani) computes fast, robust ANI and aligned fraction for metagenomic genomes and contigs [paper](https://doi.org/10.1101/2023.01.18.524587)
+* :construction: [**skani**](https://github.com/bluenote-1577/skani) computes fast, robust ANI and aligned fraction for metagenomic genomes and contigs ([paper](https://doi.org/10.1101/2023.01.18.524587))
 
 # Genome quality check and annotation
 
@@ -228,16 +225,10 @@ For this general task were developed two "softwares" (i.e., names to add in the 
 * :construction: [**busco**](https://gitlab.com/ezlab/busco/-/releases#5.4.6) assesses genome assembly and annotation completeness with Benchmarking Universal Single-Copy Orthologs ([paper](https://doi.org/10.1002/cpz1.323))
 * :construction: [**pirate**](https://github.com/SionBayliss/PIRATE) identifies and classifies orthologous gene families in bacterial pangenomes over a wide range of sequence similarity thresholds ([paper](https://doi.org/10.1093/gigascience/giz119))
 * :construction: [**srst2**](https://github.com/katholt/srst2) reports the presence of Sequence Types and/or reference genes ([paper](https://doi.org/10.1186/s13073-014-0090-6))
-* :construction: [****]()  ([paper]())
-* :construction: [****]()  ([paper]())
-* :construction: [****]()  ([paper]())
-* :construction: [****]()  ([paper]())
-* :construction: [****]()  ([paper]())
-
 
 # Strain-level analysis
 
-* [**lorikeet**](https://github.com/rhysnewell/Lorikeet) is a within-species variant analysis pipeline for metagenomic communities that utilizes both long and short reads (no paper)
+* [**lorikeet**](https://github.com/rhysnewell/Lorikeet) is a within-species variant analysis pipeline for metagenomic communities that utilizes both long and short reads (no paper yet)
   - [**lorikeet_call**](https://rhysnewell.github.io/Lorikeet/usage/variant_calling) for reassembly-based variant calling only
   - [**lorikeet_consensus**](https://rhysnewell.github.io/Lorikeet/usage) for genomes consensus only
   - [**lorikeet_genotype**](https://rhysnewell.github.io/Lorikeet/usage/genotyping) for genotyping and abundance only
@@ -250,7 +241,7 @@ For this general task were developed two "softwares" (i.e., names to add in the 
 # Pipeline suites
 
 * :construction: [**squeezemeta**](https://github.com/jtamames/SqueezeMeta) is a complete metagenomic analysis pipeline ([paper](https://www.frontiersin.org/articles/10.3389/fmicb.2018.03349/full))
-* :construction: [**anvio**](https://anvio.org/) integrates multi-omics at scale [paper](https://peerj.com/articles/1319/?testing), [paper](https://www.nature.com/articles/s41564-020-00834-3))
+* :construction: [**anvio**](https://anvio.org/) integrates multi-omics at scale ([paper1](https://peerj.com/articles/1319/?testing), [paper2](https://www.nature.com/articles/s41564-020-00834-3))
 
 # Visualisation
 
