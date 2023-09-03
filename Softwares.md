@@ -127,6 +127,7 @@ For this general task were developed two "softwares" (i.e., names to add in the 
 * :construction: [**signalp**](https://services.healthtech.dtu.dk/service.php?SignalP-6.0) predicts the presence of signal peptides and location of their cleavage sites in proteins ([paper](https://link.springer.com/article/10.1007/s10930-019-09838-3))
 * :construction: [**itasser**](https://zhanggroup.org/I-TASSER/) predicts protein structure annotates function based on protein structure ([paper](https://www.nature.com/articles/nmeth.3213))
 * :construction: :cyclone: [**metamarker**](https://bitbucket.org/mkoohim/metamarker) is a *de novo* pipeline to discover novel metagenomic biomarkers. ([paper](https://doi.org/10.1093/bioinformatics/btz123))
+* :construction: [**srst2**](https://github.com/katholt/srst2) reports the presence of Sequence Types and/or reference genes ([paper](https://doi.org/10.1186/s13073-014-0090-6))
 
 ### rRNA
 
@@ -224,7 +225,6 @@ For this general task were developed two "softwares" (i.e., names to add in the 
 * :construction: [**gtdbtk**](https://ecogenomics.github.io/GTDBTk/index.html) allows for the taxonomic classification of bacterial and archaeal genomes based on [GTDB](https://gtdb.ecogenomic.org/). ([paper](https://academic.oup.com/bioinformatics/article/36/6/1925/5626182))
 * :construction: [**busco**](https://gitlab.com/ezlab/busco/-/releases#5.4.6) assesses genome assembly and annotation completeness with Benchmarking Universal Single-Copy Orthologs ([paper](https://doi.org/10.1002/cpz1.323))
 * :construction: [**pirate**](https://github.com/SionBayliss/PIRATE) identifies and classifies orthologous gene families in bacterial pangenomes over a wide range of sequence similarity thresholds ([paper](https://doi.org/10.1093/gigascience/giz119))
-* :construction: [**srst2**](https://github.com/katholt/srst2) reports the presence of Sequence Types and/or reference genes ([paper](https://doi.org/10.1186/s13073-014-0090-6))
 
 # Strain-level analysis
 
