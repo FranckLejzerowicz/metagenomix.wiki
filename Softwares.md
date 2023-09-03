@@ -8,7 +8,6 @@ Note that some tools are *holistic*, meaning that will run on all samples or all
 
 # Pre-processing
 
-* [**edit**](https://github.com/FranckLejzerowicz/metagenomix/blob/fe55f40528488696008cbf5c564184cbf679f2bf/metagenomix/tools/preprocess.py#L133) was developed for `metagenomix` specifically in order to add the read orientation to raw reads headers (it is always run first and can not be selected explicitely in the pipeline configuration file)
 * [**count**](https://github.com/FranckLejzerowicz/metagenomix/blob/fe55f40528488696008cbf5c564184cbf679f2bf/metagenomix/tools/preprocess.py#L201) was developed for `metagenomix` specifically to count the reads in sequence data files
 * [**fastqc**](https://github.com/s-andrews/FastQC) A quality control analysis tool for high throughput sequencing data
 * [**fastp**](https://github.com/OpenGene/fastp) provide fast all-in-one preprocessing for FastQ files. This tool is developed in C++ with multithreading supported to afford high performance ([paper](https://doi.org/10.1093/bioinformatics/bty560))
