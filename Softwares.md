@@ -62,7 +62,6 @@ For this general task were developed two "softwares" (i.e., names to add in the 
 * :construction: [**metaxa2**](https://microbiology.se/software/metaxa2/) improves the identification and taxonomic classification of small and large subunit rRNA in metagenomic data ([paper](https://doi.org/10.1111/1755-0998.12399))
 * :construction: [**phylophlan**](https://huttenhower.sph.harvard.edu/phylophlan/) is an integrated pipeline for large-scale phylogenetic profiling of genomes and metagenomes ([paper](https://www.nature.com/articles/s41467-020-16366-7))
 * :construction: [**phyloflash**](http://hrgv.github.io/phyloFlash/) Reconstruct the SSU rRNAs and explore phylogenetic composition of an illumina (meta)genomic dataset. ([paper](https://journals.asm.org/doi/10.1128/mSystems.00920-20))
-* :construction: [**metamarker**]()
 * :construction: [**mocat2**](https://mocat.embl.de/) Taxonomic and functional abundance profiling, reads assembler and gene prediction. ([paper](https://academic.oup.com/bioinformatics/article/32/16/2520/1743334))
 * :construction: [**motus**](https://github.com/motu-tool/mOTUs) estimates relative taxonomic abundance of known and currently unknown microbial community members using metagenomic shotgun sequencing data ([paper](https://doi.org/10.1038/s41467-019-08844-4))
 * :construction: [**ngless**](https://github.com/ngless-toolkit/ngless) is a domain-specific language for next-generation sequencing data processing ([paper](https://doi.org/10.1186/s40168-019-0684-8))
