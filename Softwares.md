@@ -166,7 +166,6 @@ For this general task were developed two "softwares" (i.e., names to add in the 
 * [**metacompare**](https://github.com/minoh0201/MetaCompare) estimate potential for ARGs to be disseminated into human pathogens from a given environmental sample using resistome risk prioritization ([paper](https://doi.org/10.1093/femsec/fiy079))
 * :construction: [**resfinder**](https://bitbucket.org/genomicepidemiology/resfinder/src/master/) identifies acquired antimicrobial resistance genes in total or partial sequenced isolates of bacteria ([paper](https://doi.org/10.1093/jac/dkaa345))
 * :construction: [**amrplusplus2**](https://github.com/meglab-metagenomics/amrplusplus_v2) is an easy to use app that identifies and characterizes resistance genes within sequence data ([paper](https://doi.org/10.1093/nar/gkw1009))
-* :construction: [**amrfinderplus**](https://github.com/ncbi/amr) find acquired antimicrobial resistance genes and some point mutations in protein or assembled nucleotide sequences ([paper](https://doi.org/10.1038/s41598-021-91456-0))
 * :construction: [**argsoap**](https://github.com/biofuture/Ublastx_stageone) annotates and classify antibiotic resistance gene-like sequences from metagenomic data ([paper](https://doi.org/10.1093/bioinformatics/bty053))
 * :construction: [**ariba**](https://github.com/sanger-pathogens/ariba) identifies antibiotic resistance genes by running local assemblies ([paper](https://doi.org/10.1099%2Fmgen.0.000131))
 
