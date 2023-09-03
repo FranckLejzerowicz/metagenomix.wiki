@@ -65,6 +65,7 @@ For this general task were developed two "softwares" (i.e., names to add in the 
 * :construction: [**mocat2**](https://mocat.embl.de/) Taxonomic and functional abundance profiling, reads assembler and gene prediction. ([paper](https://academic.oup.com/bioinformatics/article/32/16/2520/1743334))
 * :construction: [**motus**](https://github.com/motu-tool/mOTUs) estimates relative taxonomic abundance of known and currently unknown microbial community members using metagenomic shotgun sequencing data ([paper](https://doi.org/10.1038/s41467-019-08844-4))
 * :construction: [**ngless**](https://github.com/ngless-toolkit/ngless) is a domain-specific language for next-generation sequencing data processing ([paper](https://doi.org/10.1186/s40168-019-0684-8))
+* :construction: [**ngmetaprofiler**](https://github.com/ngless-toolkit/ng-meta-profiler) is a profiler for metagenomics based on NGLess ([paper](https://doi.org/10.1186/s40168-019-0684-8))
 * :construction: [**kaiju**](https://github.com/bioinformatics-centre/kaiju) is a fast and sensitive taxonomic classifier for metagenomics ([paper](https://doi.org/10.1038/ncomms11257))
 * :construction: [**metaphlan4**](https://huttenhower.sph.harvard.edu/metaphlan/) profiles the composition of microbial communities (Bacteria, Archaea and Eukaryotes) from metagenomic shotgun sequencing data (i.e. not 16S) with species-level ([paper](https://doi.org/10.1038/s41587-023-01688-w))
 * :construction: [**closedref**](http://qiime.org/scripts/pick_closed_reference_otus.html) picks OTUs using a closed reference and constructs an OTU table ([paper](https://doi.org/10.1038/nmeth.f.303))
@@ -180,6 +181,7 @@ For this general task were developed two "softwares" (i.e., names to add in the 
 * :construction: [**tmhmm**](https://services.healthtech.dtu.dk/service.php?TMHMM-2.0) Prediction of transmembrane helices in proteins. ([paper](https://www.sciencedirect.com/science/article/abs/pii/S0022283600943158?via%3Dihub))
 * :construction: [**ioncom**](https://zhanggroup.org/IonCom/) Ligand-specific method for small ligand (including metal and acid radical ions) binding site prediction. ([paper](https://academic.oup.com/bioinformatics/article/32/21/3260/2415108?login=true))
 * :construction: [**deeptmhmm**](https://dtu.biolib.com/DeepTMHMM) is a deep learning model for transmembrane topology prediction and classification ([paper](https://doi.org/10.1101/2022.04.08.487609))
+* :construction: [**keggcharter**](https://github.com/iquasere/KEGGCharter) represents genomic potential and transcriptomic expression into KEGG pathways ([paper](https://doi.org/10.1016/j.csbj.2022.03.042))
 
 ### Plasmids
 
@@ -190,6 +192,7 @@ For this general task were developed two "softwares" (i.e., names to add in the 
 * :construction: [**oritfinder**](https://doi.org/10.1093/nar/gky352) identifies origin of transfers in DNA sequences of bacterial mobile genetic elements ([paper](http://bioinfo-mml.sjtu.edu.cn/oriTfinder))
 * :construction: [**deeplasmid**](https://github.com/wandreopoulos/deeplasmid) Separates plasmids from chromosomal sequences (ML). ([paper](https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkab1115/6454267))
 * :construction: [**rfplasmid**](https://github.com/aldertzomer/RFPlasmid) predicts plasmid contigs from assemblies ([paper](https://doi.org/10.1099/mgen.0.000683))
+* :construction: [**plasflow**](https://github.com/smaegol/PlasFlow) predicts plasmid sequences in metagenomic assemblies ([paper](https://doi.org/10.1093/nar/gkx1321))
 
 ### Viruses
 
