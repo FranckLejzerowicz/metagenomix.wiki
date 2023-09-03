@@ -250,3 +250,4 @@ For this general task were developed two "softwares" (i.e., names to add in the 
 # Visualisation
 
 * :construction: [**graphlan**](https://github.com/biobakery/graphlan) High-quality circular representations of taxonomic and phylogenetic trees.
+* :construction: [**mummer2circos**](https://github.com/metagenlab/mummer2circos) Circular bacterial genome plots based on BLAST or NUCMER/PROMER alignments.
