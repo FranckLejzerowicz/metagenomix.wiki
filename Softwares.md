@@ -194,6 +194,10 @@ For this general task were developed two "softwares" (i.e., names to add in the 
 * :construction: [**deeplasmid**](https://github.com/wandreopoulos/deeplasmid) Separates plasmids from chromosomal sequences (ML). ([paper](https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkab1115/6454267))
 * :construction: [**rfplasmid**](https://github.com/aldertzomer/RFPlasmid) predicts plasmid contigs from assemblies ([paper](https://doi.org/10.1099/mgen.0.000683))
 * :construction: [**plasflow**](https://github.com/smaegol/PlasFlow) predicts plasmid sequences in metagenomic assemblies ([paper](https://doi.org/10.1093/nar/gkx1321))
+* :construction: [**pprmeta**](https://github.com/zhenchengfang/PPR-Meta) identifies phages and plasmids from metagenomic fragments using deep learning ([paper](https://doi.org/10.1093/gigascience/giz066))
+
+
+
 
 ### Viruses
 
