@@ -88,7 +88,6 @@ For this general task were developed two "softwares" (i.e., names to add in the 
 * [**megahit**](https://github.com/voutcn/megahit) is an ultra-fast and memory-efficient NGS assembler ([paper](https://doi.org/10.1093/bioinformatics/btv033))
 * [**unicycler**](https://github.com/rrwick/Unicycler) is a hybrid assembly pipeline for bacterial genomes ([paper](https://doi.org/10.1371/journal.pcbi.1005595))
 * [**metamic**](https://github.com/ZhaoXM-Lab/metaMIC) identifies and corrects misassemblies of (meta)genomic assemblies ([paper](https://doi.org/10.1186/s13059-022-02810-y))
-* :construction: [**mac**](https://github.com/bioinfomaticsCSU/MAC) Merging assemblies by using adjacency algebraic model and classification. ([paper](https://doi.org/10.3389/fgene.2019.01396))
 * :construction: [**tricycler**](https://github.com/rrwick/Trycycler) generates consensus long-read assemblies for bacterial genomes ([paper](https://doi.org/10.1186/s13059-021-02483-z))
 
 # Binning
