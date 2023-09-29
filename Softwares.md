@@ -192,6 +192,7 @@ For this general task were developed two "softwares" (i.e., names to add in the 
 * [**plasmidfinder**](https://bitbucket.org/genomicepidemiology/plasmidfinder/src/master/) identifies and types plasmid replicons in whole-genome sequencing data ([paper](https://doi.org/10.1007/978-1-4939-9877-7_20))
 * [**platon**](https://github.com/oschwengers/platon) Identifies and characterizes bacterial plasmid-borne contigs from short-read draft assemblies ([paper](https://doi.org/10.1099/mgen.0.000398))
 * [**genomad**](https://github.com/apcamargo/genomad) identifies mobile genetic elements ([paper](https://doi.org/10.1038/s41587-023-01953-y))
+* :construction: [**plasclass**](https://github.com/Shamir-Lab/PlasClass) classifies sequences of plasmid or chromosomal origin ([paper](https://doi.org/10.1371/journal.pcbi.1007781))
 * :construction: [**oritfinder**](https://doi.org/10.1093/nar/gky352) identifies origin of transfers in DNA sequences of bacterial mobile genetic elements ([paper](http://bioinfo-mml.sjtu.edu.cn/oriTfinder))
 * :construction: [**deeplasmid**](https://github.com/wandreopoulos/deeplasmid) Separates plasmids from chromosomal sequences (ML). ([paper](https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkab1115/6454267))
 * :construction: [**rfplasmid**](https://github.com/aldertzomer/RFPlasmid) predicts plasmid contigs from assemblies ([paper](https://doi.org/10.1099/mgen.0.000683))
