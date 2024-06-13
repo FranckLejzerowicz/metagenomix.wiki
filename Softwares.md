@@ -143,6 +143,7 @@ For this general task were developed two "softwares" (i.e., names to add in the 
 
 * [**ccfind**](https://github.com/yosuken/ccfind) detect circular complete genomes with clues of terminal redundancy, originally designed for identification of complete virus genomes from metagenome assembly ([paper](https://doi.org/10.1128/mSphere.00359-16))
 * [**circlator**](https://github.com/sanger-pathogens/circlator) circularizes genome assemblies ([paper](https://doi.org/10.1186/s13059-015-0849-0))
+* :construction: [**circlemap**](https://github.com/iprada/Circle-Map) is a method for circular DNA detection based on probabilistic mapping of ultrashort reads ([paper](https://doi.org/10.1186/s12859-019-3160-3))
 
 ### Eukaryotic sequences
 
